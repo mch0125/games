@@ -1,20 +1,7 @@
 {
  "id": "idiom02",
- "theme": "station",
- "menu": [
-  [
-   "LINE 1",
-   "→"
-  ],
-  [
-   "LINE 2",
-   "←"
-  ],
-  [
-   "EXIT",
-   "↑"
-  ]
- ],
+ "theme": "office",
+ "menu": null,
  "header": [
   "미드에 자주 나오는 표현",
   "“Break a leg” 무슨 뜻?"

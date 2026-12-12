@@ -55,6 +55,138 @@ const THEMES = {
            board:'#24375e', boardEdge:'#16223b', ctop:'#e9dcc0', cfront:'#5b3a2a', cstripe:'#d9b24a', cline:'#432a1e'},
   station:{sign:'INFO',   wall:['#e9f1f7','#c3d6e4'], aw:['#2a6fb0','#ffffff'], plate:'#1f2f45', signFill:'#ffffff', signStroke:'#2a6fb0', lamp:'#2a6fb0',
            board:'#1f2f45', boardEdge:'#111a27', ctop:'#d6dde5', cfront:'#2a6fb0', cstripe:'#ffd84d', cline:'#1f5a92'},
+  // 장소형 테마: custom 배경 + 앞쪽 소품(prop)
+  home:    {custom:'home',    prop:'table', wall:['#f6e9d7','#ead2b5']},
+  office:  {custom:'office',  prop:'desk',  wall:['#e8edf2','#cfd8e1']},
+  hallway: {custom:'hallway', prop:'none',  wall:['#f3f0e6','#e3dccb']},
+  dmv:     {custom:'dmv',     prop:'none',  wall:['#bfe4ff','#eef8ff']},
+  cinema:  {custom:'cinema',  prop:'none',  wall:['#6a2432','#3a141c']},
+};
+const FLOOR_Y = 1150;
+const R = (x,y,w,h,fill,extra='') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}" ${extra}/>`;
+const STK = (w=5) => `stroke="${INK}" stroke-width="${w}" stroke-linejoin="round"`;
+const CUSTOM = {
+  home(){
+    let s = `<rect width="1080" height="1920" fill="url(#wall)"/>`;
+    for (let x=0;x<1080;x+=60) s += R(x,0,30,FLOOR_Y,'#fff','opacity=".18"');
+    s += R(0,0,1080,90,'#fffaf1') + `<line x1="0" y1="90" x2="1080" y2="90" stroke="#c9b08c" stroke-width="8"/>`;
+    // 창문 + 커튼
+    s += `<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fd3f5"/><stop offset="1" stop-color="#dff1fb"/></linearGradient></defs>`;
+    s += R(110,390,330,420,'url(#sky)',STK(8)+' rx="8"');
+    s += `<circle cx="370" cy="460" r="36" fill="#ffd45a"/>`;
+    s += `<ellipse cx="200" cy="760" rx="160" ry="70" fill="#8cc97a"/>`;
+    s += `<line x1="275" y1="390" x2="275" y2="810" stroke="#fff" stroke-width="12"/><line x1="110" y1="600" x2="440" y2="600" stroke="#fff" stroke-width="12"/>`;
+    s += R(110,390,330,420,'none',STK(8)+' rx="8"');
+    s += `<path d="M80 370 L170 370 Q150 600 190 840 L80 840 Z" fill="#d9776b" ${STK(5)}/>`;
+    s += `<path d="M470 370 L380 370 Q400 600 360 840 L470 840 Z" fill="#d9776b" ${STK(5)}/>`;
+    s += R(70,356,420,22,'#8a5a3a',STK(4)+' rx="10"');
+    // 액자
+    s += R(640,410,260,200,'#fdf6e6',STK(6)+' rx="6"') + R(660,430,220,160,'#bfe3f2');
+    s += `<path d="M660 590 L730 500 L790 560 L830 520 L880 590 Z" fill="#6fb36a"/>`;
+    s += R(640,410,260,200,'none','stroke="#8a5a3a" stroke-width="14" rx="6"');
+    // 스탠드 조명
+    s += `<line x1="985" y1="700" x2="985" y2="${FLOOR_Y}" stroke="${INK}" stroke-width="8"/>`;
+    s += `<path d="M930 700 L1040 700 L1015 600 L955 600 Z" fill="#ffd98a" ${STK(5)}/>`;
+    // 바닥
+    s += R(0,FLOOR_Y-14,1080,18,'#fffaf1',STK(3));
+    s += R(0,FLOOR_Y+4,1080,1920-FLOOR_Y,'#c58f5e');
+    for (let y=FLOOR_Y+70;y<1920;y+=80) s += `<line x1="0" y1="${y}" x2="1080" y2="${y}" stroke="#a8754a" stroke-width="4"/>`;
+    return s;
+  },
+  office(){
+    let s = `<rect width="1080" height="1920" fill="url(#wall)"/>`;
+    // 통유리창 + 도시
+    s += R(40,370,1000,560,'#d3e8f7',STK(8)+' rx="6"');
+    const bld = [[60,620,120,'#a9bccf'],[190,540,110,'#93a9bf'],[310,660,140,'#b4c5d6'],[460,500,120,'#8ea4ba'],[590,600,130,'#a9bccf'],[730,560,110,'#93a9bf'],[850,640,170,'#b4c5d6']];
+    for (const [x,y,w,c] of bld){
+      s += R(x,y,w,930-y,c);
+      for (let yy=y+25; yy<900; yy+=45) for (let xx=x+18; xx<x+w-20; xx+=34) s += R(xx,yy,16,22,'#e9f3fb');
+    }
+    for (const x of [290,540,790]) s += `<line x1="${x}" y1="370" x2="${x}" y2="930" stroke="#4a5563" stroke-width="12"/>`;
+    s += R(40,370,1000,560,'none','stroke="#4a5563" stroke-width="16" rx="6"');
+    // 표지판
+    s += R(300,380,480,90,'#2b3442',STK(5)+' rx="16"');
+    s += txt(540, 442, 'INTERVIEW ROOM', 46, '#fff', {stroke:false, ls:4, maxw:440});
+    // 화분
+    s += `<path d="M950 1060 L1040 1060 L1025 1150 L965 1150 Z" fill="#c4744a" ${STK(5)}/>`;
+    s += `<ellipse cx="970" cy="1000" rx="40" ry="70" fill="#4f9d5d" ${STK(4)}/><ellipse cx="1020" cy="990" rx="38" ry="80" fill="#5fb06c" ${STK(4)}/>`;
+    // 바닥 카펫
+    s += R(0,FLOOR_Y-8,1080,10,'#6b7684');
+    s += R(0,FLOOR_Y,1080,1920-FLOOR_Y,'#9aa4b1');
+    return s;
+  },
+  hallway(){
+    let s = `<rect width="1080" height="1920" fill="url(#wall)"/>`;
+    // 사물함
+    for (let i=0;i<9;i++){
+      const x = i*120;
+      s += R(x+4,470,112,FLOOR_Y-470,'#3c7cc4',STK(5)+' rx="6"');
+      for (const y of [500,525,550]) s += `<line x1="${x+30}" y1="${y}" x2="${x+90}" y2="${y}" stroke="#2a5b94" stroke-width="7" stroke-linecap="round"/>`;
+      s += R(x+86,760,12,60,'#cfd8e3',STK(3)+' rx="5"');
+      s += `<line x1="${x+4}" y1="810" x2="${x+116}" y2="810" stroke="#2a5b94" stroke-width="5"/>`;
+    }
+    s += R(0,455,1080,18,'#2a5b94');
+    // 파티 포스터
+    s += `<g transform="rotate(-4 770 560)">` + R(640,380,260,330,'#ffe066',STK(6)+' rx="6"');
+    s += txt(770, 470, 'PARTY!', 62, '#e0352b', {stroke:false});
+    s += txt(770, 540, 'FRI 8PM', 44, INK, {stroke:false, weight:800});
+    for (const [x,y,c] of [[670,600,'#e0352b'],[720,640,'#2f9e5a'],[790,610,'#3c7cc4'],[850,650,'#e0352b'],[700,680,'#9b59b6'],[860,590,'#2f9e5a']])
+      s += `<circle cx="${x}" cy="${y}" r="10" fill="${c}"/>`;
+    s += R(745,368,50,22,'#cfe8ff','opacity=".85"') + `</g>`;
+    // 바닥 타일
+    s += R(0,FLOOR_Y,1080,1920-FLOOR_Y,'#e8e1d0');
+    for (let y=FLOOR_Y, r=0; y<1920; y+=90, r++)
+      for (let x=(r%2)*90; x<1080; x+=180) s += R(x,y,90,90,'#d6ccb4');
+    return s;
+  },
+  dmv(){
+    let s = `<rect width="1080" height="1920" fill="url(#wall)"/>`;
+    for (const [x,y] of [[150,80],[820,60]]) s += `<g fill="#fff"><ellipse cx="${x}" cy="${y}" rx="90" ry="40"/><ellipse cx="${x+60}" cy="${y-20}" rx="60" ry="40"/></g>`;
+    // 건물
+    s += R(110,420,860,600,'#efe6d2',STK(6));
+    s += R(90,400,900,40,'#b9a98a',STK(5));
+    s += R(250,460,580,100,'#2f6b4f',STK(5)+' rx="12"');
+    s += txt(540, 527, 'DRIVER TEST CENTER', 44, '#fff', {stroke:false, ls:2, maxw:540});
+    for (const x of [160,330,640,810]) s += R(x,620,110,130,'#b8dcf2',STK(5)+' rx="6"');
+    s += R(470,820,140,200,'#8a5a3a',STK(5)+' rx="6"');
+    // 나무
+    for (const x of [60,1020]) s += R(x-12,880,24,140,'#7a4b2c') + `<circle cx="${x}" cy="850" r="75" fill="#5fae5c" ${STK(5)}/>`;
+    // 도로
+    s += R(0,1010,1080,910,'#666d77');
+    s += R(0,1010,1080,14,'#4c525a');
+    for (let x=20;x<1080;x+=160) s += R(x,1180,90,16,'#fff','opacity=".85"');
+    // 연습용 차
+    s += `<path d="M0 1050 L60 990 L210 990 L270 1050 L290 1110 L0 1110 Z" fill="#e0453b" ${STK(5)}/>`;
+    s += `<path d="M40 1048 L80 1005 L190 1005 L230 1048 Z" fill="#cfe8f7" ${STK(4)}/>`;
+    s += `<circle cx="70" cy="1112" r="28" fill="#2b2f3a"/><circle cx="230" cy="1112" r="28" fill="#2b2f3a"/>`;
+    // 라바콘
+    for (const x of [380,960]) s += `<path d="M${x-30} 1120 L${x-10} 1040 L${x+10} 1040 L${x+30} 1120 Z" fill="#f08a24" ${STK(4)}/>` + R(x-40,1116,80,14,'#f08a24',STK(4)) + R(x-20,1070,40,12,'#fff');
+    return s;
+  },
+  cinema(){
+    let s = `<rect width="1080" height="1920" fill="url(#wall)"/>`;
+    // 간판 (전구)
+    s += R(290,370,500,120,'#1d0b10',STK(6)+' rx="20"');
+    for (let x=310;x<=770;x+=32){ s += `<circle cx="${x}" cy="385" r="7" fill="#ffd45a"/><circle cx="${x}" cy="475" r="7" fill="#ffd45a"/>`; }
+    s += txt(540, 452, 'CINEMA', 64, '#ffe9a8', {sw:7, strokeColor:'#e0352b', ls:12});
+    // 포스터
+    s += R(50,520,260,380,'#151017','stroke="#d9b24a" stroke-width="12" rx="6"');
+    s += txt(180, 600, 'HORROR', 48, '#e0352b', {stroke:false});
+    s += `<ellipse cx="140" cy="720" rx="22" ry="14" fill="#e8f86b"/><ellipse cx="220" cy="720" rx="22" ry="14" fill="#e8f86b"/>`;
+    s += `<circle cx="140" cy="720" r="7" fill="${INK}"/><circle cx="220" cy="720" r="7" fill="${INK}"/>`;
+    s += txt(180, 860, 'NIGHT', 36, '#aaa', {stroke:false, weight:800});
+    s += R(770,520,260,380,'#f6c1cf','stroke="#d9b24a" stroke-width="12" rx="6"');
+    s += txt(900, 600, 'LOVE', 52, '#c2185b', {stroke:false});
+    s += `<path d="M900 820 C820 760 830 680 880 690 C895 693 900 705 900 712 C900 705 905 693 920 690 C970 680 980 760 900 820 Z" fill="#e0352b"/>`;
+    // 티켓 가격 (영국)
+    s += R(410,540,260,110,'#1d0b10','stroke="#d9b24a" stroke-width="6" rx="12"');
+    s += txt(540, 582, 'TICKETS', 34, '#fff', {stroke:false, ls:4});
+    s += txt(540, 632, '£9', 46, '#ffd45a', {stroke:false});
+    // 카펫
+    s += R(0,FLOOR_Y,1080,1920-FLOOR_Y,'#b02a35');
+    for (let y=FLOOR_Y+40;y<1920;y+=80) for (let x=40+((y/80|0)%2)*40;x<1080;x+=80) s += `<circle cx="${x}" cy="${y}" r="8" fill="#d9b24a" opacity=".7"/>`;
+    return s;
+  },
 };
 const TH = () => THEMES[TL.theme] || THEMES.diner;
 const DEFS_FN = () => `<defs>
@@ -63,6 +195,7 @@ const DEFS_FN = () => `<defs>
   </defs>`;
 function bgDiner(){
   const th = TH();
+  if (th.custom) return CUSTOM[th.custom]();
   let s = `<rect width="1080" height="1920" fill="url(#wall)"/>`;
   s += `<rect x="0" y="300" width="1080" height="10" fill="#000" opacity=".07"/>`;
   for (let i=0;i<12;i++){
@@ -94,6 +227,36 @@ function counter(y){
   s += `<rect x="0" y="${y+34}" width="1080" height="12" fill="#000" opacity=".15"/>`;
   s += `<rect x="0" y="${y+110}" width="1080" height="28" fill="${th.cstripe}"/>`;
   for (let x=135;x<1080;x+=270) s += `<line x1="${x}" y1="${y+46}" x2="${x}" y2="1920" stroke="${th.cline}" stroke-width="5"/>`;
+  return s;
+}
+function foreground(y, close){
+  const th = TH();
+  const prop = th.prop || 'counter';
+  if (prop === 'counter') return counter(y);
+  if (prop === 'none') return '';
+  let s = '';
+  if (prop === 'table'){
+    s += `<defs><pattern id="gingham" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#fff"/><rect width="30" height="60" fill="#e56b5f" opacity=".45"/><rect width="60" height="30" fill="#e56b5f" opacity=".45"/></pattern></defs>`;
+    s += R(-10,y,1100,30,'#a8693f',STK(5)+' rx="6"');
+    s += R(0,y+30,1080,1920-y,'url(#gingham)');
+    s += `<line x1="0" y1="${y+32}" x2="1080" y2="${y+32}" stroke="${INK}" stroke-width="4"/>`;
+    const mugs = close ? [[260,1.6],[830,1.6]] : [[620,1],[900,1]];
+    for (const [x,k] of mugs){
+      const w=70*k, h=80*k;
+      s += R(x-w/2,y-h+4,w,h,'#fff',STK(5)+' rx="'+(10*k)+'"');
+      s += `<path d="M${x+w/2-2} ${y-h*0.75} q${30*k} 0 ${30*k} ${h*0.3} q0 ${h*0.3} ${-30*k} ${h*0.3}" fill="none" ${STK(6*k)}/>`;
+      s += R(x-w/2+6,y-h+16,w-12,14*k,'#8a5a3a','opacity=".8"');
+    }
+  } else if (prop === 'desk'){
+    s += R(-10,y,1100,34,'#f4f4f2',STK(5)+' rx="6"');
+    s += R(0,y+34,1080,1920-y,'#6b7684');
+    s += R(0,y+34,1080,12,'#000','opacity=".15"');
+    for (let x=270;x<1080;x+=270) s += `<line x1="${x}" y1="${y+46}" x2="${x}" y2="1920" stroke="#58626f" stroke-width="5"/>`;
+    // 노트북(뒷면)
+    const lx = close ? 540 : 760, k = close ? 1.6 : 1;
+    s += `<path d="M${lx-95*k} ${y+2} L${lx-80*k} ${y-120*k} L${lx+80*k} ${y-120*k} L${lx+95*k} ${y+2} Z" fill="#c9ced6" ${STK(5)}/>`;
+    s += `<circle cx="${lx}" cy="${y-60*k}" r="${14*k}" fill="#f4f4f2"/>`;
+  }
   return s;
 }
 function bgMint(){ return `<rect width="1080" height="1920" fill="url(#mint)"/>`; }
@@ -158,9 +321,13 @@ function penguin(mood, open){
   } else {
     s += `<path d="M178 248 L242 248 L210 290 Z" fill="#f2b234" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>`;
   }
-  // 계산대(포스기)
-  s += `<rect x="118" y="430" width="184" height="136" rx="20" fill="#b8372f" ${st}/>`;
-  s += `<circle cx="210" cy="522" r="22" fill="#f6e7c8"/>`;
+  if ((TH().prop || 'counter') === 'counter'){
+    // 계산대(포스기)
+    s += `<rect x="118" y="430" width="184" height="136" rx="20" fill="#b8372f" ${st}/>`;
+    s += `<circle cx="210" cy="522" r="22" fill="#f6e7c8"/>`;
+  } else {
+    s += `<ellipse cx="160" cy="566" rx="46" ry="20" fill="#f2b234" ${st}/><ellipse cx="260" cy="566" rx="46" ry="20" fill="#f2b234" ${st}/>`;
+  }
   return s;
 }
 function owl(mood, open){
@@ -296,7 +463,7 @@ window.renderAt = f => {
     if (sc === 'wide' || sc === 'final'){
       const pcx = sc === 'final' ? 700 : 760;
       s += place(pcx, 650, 400, 420, penguin(m.penguin || 'normal', mo('penguin')));
-      s += counter(1190);
+      s += foreground(1190, false);
       s += place(sc === 'final' ? 320 : 300, 880, 330, 400, cat(m.cat || 'normal', mo('cat')));
       if (sc === 'final' && beat.owl){
         const dt = t - beat.start;
@@ -307,7 +474,7 @@ window.renderAt = f => {
       s += place(540, 580, 860, 400, cat(m.cat || 'normal', mo('cat')));
     } else if (sc === 'penguin'){
       s += place(540, 620, 760, 420, penguin(m.penguin || 'normal', mo('penguin')));
-      s += counter(1480);
+      s += foreground(1480, true);
     }
   }
   if (beat.quiz){

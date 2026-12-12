@@ -35,12 +35,12 @@ def ep(id, theme, src, idiom, setup, hook, qnarr, A, B, wrong, react, word, word
       {"scene":"final","owl":True,"mood":{"cat":"happy","penguin":"happy","owl":"happy"},"pre":0.3,"hold":0.9,
        "say":say("narrator","ko","따라 했다면 댓글에 완료!"),"sub":{"main":"따라 했다면\n댓글에 ‘완료’!"}},
     ]
-    d = {"id":id,"theme":theme,"menu":MENU[theme],"header":[f"{src}에 자주 나오는 표현", f"“{idiom[1]}” 무슨 뜻?"],"beats":beats,
+    d = {"id":id,"theme":theme,"menu":MENU.get(theme),"header":[f"{src}에 자주 나오는 표현", f"“{idiom[1]}” 무슨 뜻?"],"beats":beats,
          "quiz":{"title":f"Q. “{idiom[1]}” 무슨 뜻?","a":{"text":A[0],"pron":A[1]},"b":{"text":B[0],"pron":B[1]}},
          "answerCard":{"text":idiom[0],"pron":idiom[2]}}
     json.dump(d, open(OUT+id+".json","w",encoding="utf-8"), ensure_ascii=False, indent=1)
 
-ep("idiom01","cafe","미드",["I'm all ears.","I'm all ears","아임 올 이어즈"],
+ep("idiom01","home","미드",["I'm all ears.","I'm all ears","아임 올 이어즈"],
    ["Can I tell you something?","캔 아이 텔 유 썸띵?","얘기 하나 해도 돼?"],
    ["Sure, I'm all ears.","슈어, 아임 올 이어즈"],
    ["“I'm all ears”\n무슨 뜻일까요?","아임 올 이어즈, 무슨 뜻일까요?"],
@@ -56,7 +56,7 @@ ep("idiom01","cafe","미드",["I'm all ears.","I'm all ears","아임 올 이어�
    "말해 봐, 잘 듣고 있어",
    ["Okay, so here's the thing…","오케이, 쏘 히어즈 더 띵…","좋아, 그게 말이야…"])
 
-ep("idiom02","station","미드",["Break a leg!","Break a leg","브레이크 어 레그!"],
+ep("idiom02","office","미드",["Break a leg!","Break a leg","브레이크 어 레그!"],
    ["I have a job interview today.","아이 해브 어 잡 인터뷰 투데이","나 오늘 면접 있어"],
    ["Oh, break a leg!","오, 브레이크 어 레그!"],
    ["“Break a leg”\n무슨 뜻일까요?","브레이크 어 레그, 무슨 뜻일까요?"],
@@ -72,7 +72,7 @@ ep("idiom02","station","미드",["Break a leg!","Break a leg","브레이크 어 
    "잘하고 와, 행운을 빌어!",
    ["Thanks! I'll do my best.","땡스! 아일 두 마이 베스트","고마워! 최선을 다할게"])
 
-ep("idiom03","diner","미드",["I'm on the fence.","I'm on the fence","아임 온 더 펜스"],
+ep("idiom03","hallway","미드",["I'm on the fence.","I'm on the fence","아임 온 더 펜스"],
    ["Are you going to the party?","아 유 고잉 투 더 파티?","너 파티 갈 거야?"],
    ["Hmm, I'm on the fence.","흠, 아임 온 더 펜스"],
    ["“I'm on the fence”\n무슨 뜻일까요?","아임 온 더 펜스, 무슨 뜻일까요?"],
@@ -88,7 +88,7 @@ ep("idiom03","diner","미드",["I'm on the fence.","I'm on the fence","아임 �
    "아직 고민 중이야",
    ["Take your time.","테익 유어 타임","천천히 생각해"])
 
-ep("idiom04","market","미드",["Don't beat yourself up.","Don't beat yourself up","돈 비트 유어셀프 업"],
+ep("idiom04","dmv","미드",["Don't beat yourself up.","Don't beat yourself up","돈 비트 유어셀프 업"],
    ["I failed my driving test again.","아이 페일드 마이 드라이빙 테스트 어게인","나 운전면허 시험 또 떨어졌어"],
    ["Hey, don't beat yourself up.","헤이, 돈 비트 유어셀프 업"],
    ["“Don't beat yourself up”\n무슨 뜻일까요?","돈 비트 유어셀프 업, 무슨 뜻일까요?"],
@@ -104,7 +104,7 @@ ep("idiom04","market","미드",["Don't beat yourself up.","Don't beat yourself u
    "너무 자책하지 마",
    ["Thanks, that helps.","땡스, 댓 헬프스","고마워, 힘이 된다"])
 
-ep("idiom05","hotel","영드",["It's not my cup of tea.","not my cup of tea","잇츠 낫 마이 컵 오브 티"],
+ep("idiom05","cinema","영드",["It's not my cup of tea.","not my cup of tea","잇츠 낫 마이 컵 오브 티"],
    ["Do you like horror movies?","두 유 라이크 호러 무비즈?","공포영화 좋아해?"],
    ["Not really. It's not my cup of tea.","낫 리얼리. 잇츠 낫 마이 컵 오브 티"],
    ["“not my cup of tea”\n무슨 뜻일까요?","낫 마이 컵 오브 티, 무슨 뜻일까요?"],

@@ -1,20 +1,7 @@
 {
  "id": "idiom04",
- "theme": "market",
- "menu": [
-  [
-   "MILK",
-   "$4"
-  ],
-  [
-   "BREAD",
-   "$3"
-  ],
-  [
-   "EGGS",
-   "$5"
-  ]
- ],
+ "theme": "dmv",
+ "menu": null,
  "header": [
   "미드에 자주 나오는 표현",
   "“Don't beat yourself up” 무슨 뜻?"
