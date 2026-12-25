@@ -1,0 +1,366 @@
+{
+ "id": "idiom12",
+ "theme": "library",
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“call it a day” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.4,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Should we keep studying?"
+   },
+   "sub": {
+    "main": "Should we keep studying?",
+    "pron": "슈드 위 킵 스터딩?",
+    "mean": "공부 더 할까?"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.7,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Nah, let's call it a day."
+   },
+   "sub": {
+    "main": "Nah, let's call it a day.",
+    "pron": "나, 렛츠 콜 잇 어 데이"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "콜 잇 어 데이, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“call it a day”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“call it a day”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Call it a day? But it's night now!"
+   },
+   "sub": {
+    "main": "Call it a day? But it's night now!",
+    "pron": "콜 잇 어 데이? 벗 잇츠 나잇 나우!",
+    "mean": "‘데이’라고? 지금 밤인데!"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.5,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean let's stop for today."
+   },
+   "sub": {
+    "main": "No, I mean let's stop for today.",
+    "pron": "노, 아이 민 렛츠 스탑 포 투데이",
+    "mean": "아니, 오늘은 그만하자고."
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "Let's call it a day."
+   },
+   "sub": {
+    "main": "Let's call it a day.",
+    "mean": "오늘은 여기까지 하자"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "call it a day",
+    "line1": "콜 잇 어 데이 = 오늘은 끝!",
+    "line2": "일·공부를 마무리할 때"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "콜 잇 어 데이는 오늘은 여기까지라는 뜻이에요"
+   },
+   "sub": {
+    "main": "call it a day는\n‘오늘은 여기까지’라는 뜻이에요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘하루라고 부르자’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "하루라고 부르자가 아니에요"
+   },
+   "sub": {
+    "main": "‘하루라고 부르자’가\n아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "마무리할 때 = Let's call it a day"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "일이나 공부를 끝낼 때 써요"
+   },
+   "sub": {
+    "main": "일이나 공부를\n끝낼 때 써요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "콜 잇 어는 콜리러처럼 이어서"
+   },
+   "sub": {
+    "main": "call it a는\n‘콜리러’처럼 이어서"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "Let's",
+     "call it a",
+     "day."
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "Let's call it a day.",
+    "pron": "렛츠·콜리러·데이"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Let's call it a day."
+   },
+   "sub": {
+    "main": "Let's call it a day.",
+    "pron": "렛츠 콜리러 데이"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Let's call it a day."
+   },
+   "sub": {
+    "main": "Let's call it a day.",
+    "pron": "렛츠 콜리러 데이"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Let's call it a day."
+   },
+   "sub": {
+    "main": "Let's call it a day.",
+    "pron": "렛츠 콜리러 데이"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Let's call it a day."
+   },
+   "sub": {
+    "main": "Let's call it a day.",
+    "pron": "렛츠 콜리러 데이",
+    "mean": "오늘은 여기까지 하자"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.4,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Good idea. I'm exhausted."
+   },
+   "sub": {
+    "main": "Good idea. I'm exhausted.",
+    "pron": "굿 아이디어. 아임 이그저스티드",
+    "mean": "좋아, 나 완전 지쳤어"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.9,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “call it a day” 무슨 뜻?",
+  "a": {
+   "text": "오늘은 여기까지 하자",
+   "pron": "일을 마무리"
+  },
+  "b": {
+   "text": "그걸 하루라고 부르자",
+   "pron": "(직역) 그것을 하루라 불러"
+  }
+ },
+ "answerCard": {
+  "text": "Let's call it a day.",
+  "pron": "렛츠 콜 잇 어 데이"
+ }
+}

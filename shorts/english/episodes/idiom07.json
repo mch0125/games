@@ -1,0 +1,366 @@
+{
+ "id": "idiom07",
+ "theme": "office",
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“Hang in there” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.4,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I have so much work to do."
+   },
+   "sub": {
+    "main": "I have so much work to do.",
+    "pron": "아이 해브 쏘 머치 워크 투 두",
+    "mean": "할 일이 너무 많아"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.7,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Hang in there!"
+   },
+   "sub": {
+    "main": "Hang in there!",
+    "pron": "행 인 데어!"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "행 인 데어, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“Hang in there”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“Hang in there”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Hang? Like a monkey?"
+   },
+   "sub": {
+    "main": "Hang? Like a monkey?",
+    "pron": "행? 라이크 어 멍키?",
+    "mean": "매달리라고? 원숭이처럼?"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.5,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean don't give up!"
+   },
+   "sub": {
+    "main": "No, I mean don't give up!",
+    "pron": "노, 아이 민 돈 기브 업!",
+    "mean": "아니, 포기하지 말라고!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "Hang in there!"
+   },
+   "sub": {
+    "main": "Hang in there!",
+    "mean": "조금만 버텨, 힘내!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "hang in there",
+    "line1": "행 인 데어 = 조금만 버텨",
+    "line2": "힘들어도 놓지 말고 버티기"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "행 인 데어는 조금만 버텨, 힘내라는 뜻이에요"
+   },
+   "sub": {
+    "main": "hang in there는\n‘조금만 버텨, 힘내’예요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘거기 매달려 있어’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "진짜 매달리라는 게 아니에요"
+   },
+   "sub": {
+    "main": "진짜 매달리라는 게\n아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "지친 친구에게 = Hang in there!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "지친 친구를 응원할 때 써요"
+   },
+   "sub": {
+    "main": "지친 친구를\n응원할 때 써요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "행 인은 행인처럼 이어서"
+   },
+   "sub": {
+    "main": "hang in은\n‘행인’처럼 이어서"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "Hang in",
+     "there!"
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "Hang in there!",
+    "pron": "행인·데어"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Hang in there!"
+   },
+   "sub": {
+    "main": "Hang in there!",
+    "pron": "행인 데어!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Hang in there!"
+   },
+   "sub": {
+    "main": "Hang in there!",
+    "pron": "행인 데어!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Hang in there!"
+   },
+   "sub": {
+    "main": "Hang in there!",
+    "pron": "행인 데어!"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Hang in there!"
+   },
+   "sub": {
+    "main": "Hang in there!",
+    "pron": "행인 데어!",
+    "mean": "조금만 버텨, 힘내!"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.4,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Thanks, I needed that."
+   },
+   "sub": {
+    "main": "Thanks, I needed that.",
+    "pron": "땡스, 아이 니디드 댓",
+    "mean": "고마워, 힘이 난다"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.9,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “Hang in there” 무슨 뜻?",
+  "a": {
+   "text": "조금만 버텨, 힘내!",
+   "pron": "응원하는 말"
+  },
+  "b": {
+   "text": "거기 매달려 있어",
+   "pron": "(직역) 거기에 매달려"
+  }
+ },
+ "answerCard": {
+  "text": "Hang in there!",
+  "pron": "행 인 데어!"
+ },
+ "sign": "MEETING ROOM"
+}

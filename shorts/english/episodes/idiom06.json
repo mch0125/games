@@ -1,0 +1,380 @@
+{
+ "id": "idiom06",
+ "theme": "diner",
+ "menu": [
+  [
+   "BURGER",
+   "$12"
+  ],
+  [
+   "PASTA",
+   "$15"
+  ],
+  [
+   "SODA",
+   "$3"
+  ]
+ ],
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“It's on the house” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.4,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "We didn't order this dessert."
+   },
+   "sub": {
+    "main": "We didn't order this dessert.",
+    "pron": "위 디든트 오더 디스 디저트",
+    "mean": "이 디저트 안 시켰는데요"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.7,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "It's on the house!"
+   },
+   "sub": {
+    "main": "It's on the house!",
+    "pron": "잇츠 온 더 하우스!"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "잇츠 온 더 하우스, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“It's on the house”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“It's on the house”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "On the house? On the roof?"
+   },
+   "sub": {
+    "main": "On the house? On the roof?",
+    "pron": "온 더 하우스? 온 더 루프?",
+    "mean": "집 위에요? 지붕 위에요?"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.5,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean it's free!"
+   },
+   "sub": {
+    "main": "No, I mean it's free!",
+    "pron": "노, 아이 민 잇츠 프리!",
+    "mean": "아니요, 공짜라고요!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "It's on the house!"
+   },
+   "sub": {
+    "main": "It's on the house!",
+    "mean": "서비스예요, 공짜!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "on the house",
+    "line1": "온 더 하우스 = 가게가 내는",
+    "line2": "house = 가게, 식당"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "온 더 하우스는 가게가 쏜다는 뜻이에요"
+   },
+   "sub": {
+    "main": "on the house는\n‘가게가 쏜다’는 뜻이에요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘지붕 위에 있어요’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "지붕 위에 있다는 게 아니에요"
+   },
+   "sub": {
+    "main": "지붕 위에 있다는 게\n아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "친구가 살 땐 = It's on me"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "친구끼리 내가 쏠게는 잇츠 온 미"
+   },
+   "sub": {
+    "main": "친구끼리 ‘내가 쏠게’는\n‘잇츠 온 미’"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "온 더 하우스는 온더 하우스 한 번에"
+   },
+   "sub": {
+    "main": "on the house는\n‘온더 하우스’ 한 번에"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "It's",
+     "on the",
+     "house!"
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "It's on the house!",
+    "pron": "잇츠·온더·하우스"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "It's on the house!"
+   },
+   "sub": {
+    "main": "It's on the house!",
+    "pron": "잇츠 온더 하우스!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "It's on the house!"
+   },
+   "sub": {
+    "main": "It's on the house!",
+    "pron": "잇츠 온더 하우스!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "It's on the house!"
+   },
+   "sub": {
+    "main": "It's on the house!",
+    "pron": "잇츠 온더 하우스!"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "It's on the house!"
+   },
+   "sub": {
+    "main": "It's on the house!",
+    "pron": "잇츠 온더 하우스!",
+    "mean": "서비스예요!"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.4,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Wow, thank you so much!"
+   },
+   "sub": {
+    "main": "Wow, thank you so much!",
+    "pron": "와우, 땡큐 쏘 머치!",
+    "mean": "와, 정말 감사해요!"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.9,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “It's on the house” 무슨 뜻?",
+  "a": {
+   "text": "서비스예요, 공짜!",
+   "pron": "가게에서 드리는 것"
+  },
+  "b": {
+   "text": "지붕 위에 있어요",
+   "pron": "(직역) 집 위에 있어요"
+  }
+ },
+ "answerCard": {
+  "text": "It's on the house!",
+  "pron": "잇츠 온 더 하우스"
+ }
+}

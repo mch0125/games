@@ -1,0 +1,379 @@
+{
+ "id": "idiom08",
+ "theme": "cafe",
+ "menu": [
+  [
+   "COFFEE",
+   "$4"
+  ],
+  [
+   "LATTE",
+   "$5"
+  ],
+  [
+   "MUFFIN",
+   "$3"
+  ]
+ ],
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“Spill the tea” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.4,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Guess what I heard today!"
+   },
+   "sub": {
+    "main": "Guess what I heard today!",
+    "pron": "게스 왓 아이 허드 투데이!",
+    "mean": "오늘 내가 뭘 들었게!"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.7,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Ooh, spill the tea!"
+   },
+   "sub": {
+    "main": "Ooh, spill the tea!",
+    "pron": "우, 스필 더 티!"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "스필 더 티, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“Spill the tea”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“Spill the tea”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Spill it? But it's still hot!"
+   },
+   "sub": {
+    "main": "Spill it? But it's still hot!",
+    "pron": "스필 잇? 벗 잇츠 스틸 핫!",
+    "mean": "쏟으라고? 아직 뜨거운데!"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.5,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean tell me the gossip!"
+   },
+   "sub": {
+    "main": "No, I mean tell me the gossip!",
+    "pron": "노, 아이 민 텔 미 더 가십!",
+    "mean": "아니, 그 얘기 해 보라고!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "Spill the tea!"
+   },
+   "sub": {
+    "main": "Spill the tea!",
+    "mean": "썰 풀어 봐!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "spill the tea",
+    "line1": "스필 더 티 = 썰 풀다",
+    "line2": "tea = 가십, 소문 (슬랭)"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "스필 더 티는 썰 풀어 봐라는 뜻이에요"
+   },
+   "sub": {
+    "main": "spill the tea는\n‘썰 풀어 봐’라는 뜻이에요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘차를 쏟아’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "진짜 차를 쏟으라는 게 아니에요"
+   },
+   "sub": {
+    "main": "진짜 차를 쏟으라는 게\n아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "궁금한 얘기 = Spill the tea!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "친구의 가십이 궁금할 때 써요"
+   },
+   "sub": {
+    "main": "친구의 가십이\n궁금할 때 써요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "스필 더는 스필더 한 번에"
+   },
+   "sub": {
+    "main": "spill the는\n‘스필더’ 한 번에"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "Spill the",
+     "tea!"
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "Spill the tea!",
+    "pron": "스필더·티"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Spill the tea!"
+   },
+   "sub": {
+    "main": "Spill the tea!",
+    "pron": "스필더 티!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Spill the tea!"
+   },
+   "sub": {
+    "main": "Spill the tea!",
+    "pron": "스필더 티!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Spill the tea!"
+   },
+   "sub": {
+    "main": "Spill the tea!",
+    "pron": "스필더 티!"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Spill the tea!"
+   },
+   "sub": {
+    "main": "Spill the tea!",
+    "pron": "스필더 티!",
+    "mean": "썰 풀어 봐!"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.4,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Okay, you won't believe this…"
+   },
+   "sub": {
+    "main": "Okay, you won't believe this…",
+    "pron": "오케이, 유 원트 빌리브 디스…",
+    "mean": "좋아, 이거 들으면 놀랄걸…"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.9,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “Spill the tea” 무슨 뜻?",
+  "a": {
+   "text": "썰 풀어 봐!",
+   "pron": "가십 얘기해 봐"
+  },
+  "b": {
+   "text": "차를 쏟아!",
+   "pron": "(직역) 차를 엎질러"
+  }
+ },
+ "answerCard": {
+  "text": "Spill the tea!",
+  "pron": "스필 더 티!"
+ }
+}

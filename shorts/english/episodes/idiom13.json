@@ -1,0 +1,366 @@
+{
+ "id": "idiom13",
+ "theme": "funfair",
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“cold feet” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.4,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Ready for the roller coaster?"
+   },
+   "sub": {
+    "main": "Ready for the roller coaster?",
+    "pron": "레디 포 더 롤러 코스터?",
+    "mean": "롤러코스터 탈 준비 됐어?"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.7,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Hmm, I'm getting cold feet."
+   },
+   "sub": {
+    "main": "Hmm, I'm getting cold feet.",
+    "pron": "흠, 아임 게팅 콜드 핏"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "콜드 핏, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“cold feet”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“cold feet”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Cold feet? Put on some socks!"
+   },
+   "sub": {
+    "main": "Cold feet? Put on some socks!",
+    "pron": "콜드 핏? 풋 온 썸 싹스!",
+    "mean": "발이 시려? 양말 신어!"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.5,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean I'm scared now!"
+   },
+   "sub": {
+    "main": "No, I mean I'm scared now!",
+    "pron": "노, 아이 민 아임 스케어드 나우!",
+    "mean": "아니, 갑자기 무섭다고!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "I'm getting cold feet."
+   },
+   "sub": {
+    "main": "I'm getting cold feet.",
+    "mean": "갑자기 겁나"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "cold feet",
+    "line1": "콜드 핏 = 막판에 겁먹음",
+    "line2": "도전 직전의 망설임"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "겟 콜드 핏은 막판에 겁나서 망설이는 거예요"
+   },
+   "sub": {
+    "main": "get cold feet는\n막판에 겁나서 망설이는 거예요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘발이 시려’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "발이 시리다는 게 아니에요"
+   },
+   "sub": {
+    "main": "발이 시리다는 게\n아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "직전에 망설일 때 = get cold feet"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "중요한 일 직전에 겁날 때 써요"
+   },
+   "sub": {
+    "main": "중요한 일 직전에\n겁날 때 써요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "게팅은 게링처럼 부드럽게"
+   },
+   "sub": {
+    "main": "getting은\n‘게링’처럼 부드럽게"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "I'm getting",
+     "cold",
+     "feet."
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "I'm getting cold feet.",
+    "pron": "아임게링·콜드·핏"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'm getting cold feet."
+   },
+   "sub": {
+    "main": "I'm getting cold feet.",
+    "pron": "아임 게링 콜드 핏"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'm getting cold feet."
+   },
+   "sub": {
+    "main": "I'm getting cold feet.",
+    "pron": "아임 게링 콜드 핏"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'm getting cold feet."
+   },
+   "sub": {
+    "main": "I'm getting cold feet.",
+    "pron": "아임 게링 콜드 핏"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'm getting cold feet."
+   },
+   "sub": {
+    "main": "I'm getting cold feet.",
+    "pron": "아임 게링 콜드 핏",
+    "mean": "갑자기 겁나"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.4,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Don't worry, I'll ride with you!"
+   },
+   "sub": {
+    "main": "Don't worry, I'll ride with you!",
+    "pron": "돈 워리, 아일 라이드 위드 유!",
+    "mean": "걱정 마, 같이 타 줄게!"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.9,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “cold feet” 무슨 뜻?",
+  "a": {
+   "text": "갑자기 겁나",
+   "pron": "막판에 망설임"
+  },
+  "b": {
+   "text": "발이 시려",
+   "pron": "(직역) 발이 차가워져"
+  }
+ },
+ "answerCard": {
+  "text": "I'm getting cold feet.",
+  "pron": "아임 게팅 콜드 핏"
+ }
+}

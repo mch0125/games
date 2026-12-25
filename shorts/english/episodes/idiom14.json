@@ -1,0 +1,367 @@
+{
+ "id": "idiom14",
+ "theme": "home",
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“hit the sack” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.4,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Want to watch one more episode?"
+   },
+   "sub": {
+    "main": "Want to watch one more episode?",
+    "pron": "원트 투 워치 원 모어 에피소드?",
+    "mean": "한 편 더 볼래?"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.7,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Nah, I'm going to hit the sack."
+   },
+   "sub": {
+    "main": "Nah, I'm going to hit the sack.",
+    "pron": "나, 아임 고잉 투 힛 더 쌕"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "힛 더 쌕, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“hit the sack”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“hit the sack”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Hit a sack? Like boxing?"
+   },
+   "sub": {
+    "main": "Hit a sack? Like boxing?",
+    "pron": "힛 어 쌕? 라이크 복싱?",
+    "mean": "자루를 친다고? 권투처럼?"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.5,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean I'm going to bed!"
+   },
+   "sub": {
+    "main": "No, I mean I'm going to bed!",
+    "pron": "노, 아이 민 아임 고잉 투 베드!",
+    "mean": "아니, 자러 간다고!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "I'm going to hit the sack."
+   },
+   "sub": {
+    "main": "I'm going to hit the sack.",
+    "mean": "이제 자러 갈래"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "hit the sack",
+    "line1": "힛 더 쌕 = 자러 가다",
+    "line2": "sack = 옛날 짚 매트리스"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "힛 더 쌕은 자러 가다라는 뜻이에요"
+   },
+   "sub": {
+    "main": "hit the sack은\n‘자러 가다’라는 뜻이에요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘자루를 쳐’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "자루를 때린다는 게 아니에요"
+   },
+   "sub": {
+    "main": "자루를 때린다는 게\n아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "잘 시간 = hit the sack"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "나 잘게를 편하게 말할 때 써요"
+   },
+   "sub": {
+    "main": "‘나 잘게’를\n편하게 말할 때 써요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "힛 더는 히더처럼 이어서"
+   },
+   "sub": {
+    "main": "hit the는\n‘히더’처럼 이어서"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "I'm going to",
+     "hit the",
+     "sack."
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "I'm going to hit the sack.",
+    "pron": "아임고잉투·히더·쌕"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'm going to hit the sack."
+   },
+   "sub": {
+    "main": "I'm going to hit the sack.",
+    "pron": "아임 고잉 투 히더 쌕"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'm going to hit the sack."
+   },
+   "sub": {
+    "main": "I'm going to hit the sack.",
+    "pron": "아임 고잉 투 히더 쌕"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'm going to hit the sack."
+   },
+   "sub": {
+    "main": "I'm going to hit the sack.",
+    "pron": "아임 고잉 투 히더 쌕"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'm going to hit the sack."
+   },
+   "sub": {
+    "main": "I'm going to hit the sack.",
+    "pron": "아임 고잉 투 히더 쌕",
+    "mean": "이제 자러 갈래"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.4,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Okay, good night!"
+   },
+   "sub": {
+    "main": "Okay, good night!",
+    "pron": "오케이, 굿 나잇!",
+    "mean": "그래, 잘 자!"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.9,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “hit the sack” 무슨 뜻?",
+  "a": {
+   "text": "이제 자러 갈래",
+   "pron": "잠자리에 듦"
+  },
+  "b": {
+   "text": "자루를 칠 거야",
+   "pron": "(직역) 자루를 때려"
+  }
+ },
+ "answerCard": {
+  "text": "I'm going to hit the sack.",
+  "pron": "아임 고잉 투 힛 더 쌕"
+ },
+ "night": true
+}

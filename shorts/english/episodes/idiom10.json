@@ -1,0 +1,366 @@
+{
+ "id": "idiom10",
+ "theme": "park",
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“an arm and a leg” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.3,
+   "hold": 0.2,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Nice bike! Was it expensive?"
+   },
+   "sub": {
+    "main": "Nice bike! Was it expensive?",
+    "pron": "나이스 바이크! 워즈 잇 익스펜시브?",
+    "mean": "자전거 멋지다! 비쌌어?"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Yeah, it cost an arm and a leg."
+   },
+   "sub": {
+    "main": "Yeah, it cost an arm and a leg.",
+    "pron": "예, 잇 코스트 언 암 앤 어 레그"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "언 암 앤 어 레그, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“an arm and a leg”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“an arm and a leg”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "What? But your arms are right there!"
+   },
+   "sub": {
+    "main": "What? But your arms are right there!",
+    "pron": "왓? 벗 유어 암즈 아 라잇 데어!",
+    "mean": "뭐? 팔 멀쩡히 있잖아!"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean it was super expensive!"
+   },
+   "sub": {
+    "main": "No, I mean it was super expensive!",
+    "pron": "노, 아이 민 잇 워즈 수퍼 익스펜시브!",
+    "mean": "아니, 엄청 비쌌다고!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "It cost an arm and a leg."
+   },
+   "sub": {
+    "main": "It cost an arm and a leg.",
+    "mean": "엄청 비쌌어"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "an arm and a leg",
+    "line1": "언 암 앤 어 레그 = 엄청난 돈",
+    "line2": "팔다리만큼 아까운 값"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "언 암 앤 어 레그는 엄청난 돈이라는 뜻이에요"
+   },
+   "sub": {
+    "main": "an arm and a leg는\n‘엄청난 돈’이라는 뜻이에요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘팔다리를 잃었어’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "진짜 팔다리를 잃은 게 아니에요"
+   },
+   "sub": {
+    "main": "진짜 팔다리를 잃은 게\n아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "비싼 물건 = cost an arm and a leg"
+   },
+   "pre": 0.2,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "엄청 비쌌어를 재밌게 말할 때 써요"
+   },
+   "sub": {
+    "main": "‘엄청 비쌌어’를\n재밌게 말할 때 써요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "언 암 앤 어 레그는 어나맨어 레그처럼 이어서"
+   },
+   "sub": {
+    "main": "an arm and a leg는\n‘어나맨어 레그’처럼"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "It cost",
+     "an arm",
+     "and a leg."
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "It cost an arm and a leg.",
+    "pron": "잇코스트·어남·앤어레그"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "It cost an arm and a leg."
+   },
+   "sub": {
+    "main": "It cost an arm and a leg.",
+    "pron": "잇 코스트 어나맨어 레그"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "It cost an arm and a leg."
+   },
+   "sub": {
+    "main": "It cost an arm and a leg.",
+    "pron": "잇 코스트 어나맨어 레그"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.6,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "It cost an arm and a leg."
+   },
+   "sub": {
+    "main": "It cost an arm and a leg.",
+    "pron": "잇 코스트 어나맨어 레그"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.2,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "It cost an arm and a leg."
+   },
+   "sub": {
+    "main": "It cost an arm and a leg.",
+    "pron": "잇 코스트 어나맨어 레그",
+    "mean": "엄청 비쌌어"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.2,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Wow, it looks worth it!"
+   },
+   "sub": {
+    "main": "Wow, it looks worth it!",
+    "pron": "와우, 잇 룩스 워쓰 잇!",
+    "mean": "와, 그럴 만해 보여!"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.7,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “an arm and a leg” 무슨 뜻?",
+  "a": {
+   "text": "엄청 비쌌어",
+   "pron": "큰돈이 들었다"
+  },
+  "b": {
+   "text": "팔다리를 잃었어",
+   "pron": "(직역) 팔 하나 다리 하나 들었어"
+  }
+ },
+ "answerCard": {
+  "text": "It cost an arm and a leg.",
+  "pron": "잇 코스트 언 암 앤 어 레그"
+ }
+}

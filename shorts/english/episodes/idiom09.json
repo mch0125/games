@@ -1,0 +1,365 @@
+{
+ "id": "idiom09",
+ "theme": "hallway",
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“I'm down” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.4,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Want to grab pizza tonight?"
+   },
+   "sub": {
+    "main": "Want to grab pizza tonight?",
+    "pron": "원트 투 그랩 피자 투나잇?",
+    "mean": "오늘 밤에 피자 먹을래?"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.7,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Sure, I'm down!"
+   },
+   "sub": {
+    "main": "Sure, I'm down!",
+    "pron": "슈어, 아임 다운!"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "아임 다운, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“I'm down”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“I'm down”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Down? Are you feeling sad?"
+   },
+   "sub": {
+    "main": "Down? Are you feeling sad?",
+    "pron": "다운? 아 유 필링 새드?",
+    "mean": "다운? 너 우울해?"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.5,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No! I mean I'm in!"
+   },
+   "sub": {
+    "main": "No! I mean I'm in!",
+    "pron": "노! 아이 민 아임 인!",
+    "mean": "아니! 나도 낀다고!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "I'm down!"
+   },
+   "sub": {
+    "main": "I'm down!",
+    "mean": "좋아, 나도 갈래!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "I'm down",
+    "line1": "아임 다운 = 나 콜, 좋아",
+    "line2": "I'm down for it도 같은 뜻"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "아임 다운은 좋아, 나도 할래라는 뜻이에요"
+   },
+   "sub": {
+    "main": "I'm down은\n‘좋아, 나도 할래’라는 뜻이에요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "‘우울해’는 I'm feeling down"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "우울해는 아임 필링 다운이에요"
+   },
+   "sub": {
+    "main": "‘우울해’는\n‘아임 필링 다운’이에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "제안에 콜! = I'm down"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "놀자는 제안에 콜 할 때 써요"
+   },
+   "sub": {
+    "main": "놀자는 제안에\n‘콜!’ 할 때 써요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "아임 다운은 짧고 경쾌하게"
+   },
+   "sub": {
+    "main": "I'm down은\n짧고 경쾌하게"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "I'm",
+     "down!"
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "I'm down!",
+    "pron": "아임·다운"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'm down!"
+   },
+   "sub": {
+    "main": "I'm down!",
+    "pron": "아임 다운!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'm down!"
+   },
+   "sub": {
+    "main": "I'm down!",
+    "pron": "아임 다운!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'm down!"
+   },
+   "sub": {
+    "main": "I'm down!",
+    "pron": "아임 다운!"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'm down!"
+   },
+   "sub": {
+    "main": "I'm down!",
+    "pron": "아임 다운!",
+    "mean": "좋아, 나도 갈래!"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.4,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Great! Let's go at seven."
+   },
+   "sub": {
+    "main": "Great! Let's go at seven.",
+    "pron": "그레잇! 렛츠 고 앳 세븐",
+    "mean": "좋아! 7시에 가자"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.9,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “I'm down” 무슨 뜻?",
+  "a": {
+   "text": "좋아, 나도 갈래!",
+   "pron": "제안에 찬성"
+  },
+  "b": {
+   "text": "나 우울해",
+   "pron": "(직역) 나 다운됐어"
+  }
+ },
+ "answerCard": {
+  "text": "I'm down!",
+  "pron": "아임 다운!"
+ }
+}

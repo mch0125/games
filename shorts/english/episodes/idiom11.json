@@ -1,0 +1,366 @@
+{
+ "id": "idiom11",
+ "theme": "home",
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“under the weather” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.4,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "You look tired. Are you okay?"
+   },
+   "sub": {
+    "main": "You look tired. Are you okay?",
+    "pron": "유 룩 타이어드. 아 유 오케이?",
+    "mean": "피곤해 보여. 괜찮아?"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.7,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "I'm a little under the weather."
+   },
+   "sub": {
+    "main": "I'm a little under the weather.",
+    "pron": "아임 어 리틀 언더 더 웨더"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "언더 더 웨더, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“under the weather”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“under the weather”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Under the weather? It's sunny today!"
+   },
+   "sub": {
+    "main": "Under the weather? It's sunny today!",
+    "pron": "언더 더 웨더? 잇츠 써니 투데이!",
+    "mean": "날씨 아래? 오늘 맑은데!"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.5,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean I feel sick."
+   },
+   "sub": {
+    "main": "No, I mean I feel sick.",
+    "pron": "노, 아이 민 아이 필 씩",
+    "mean": "아니, 몸이 안 좋다고."
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "I'm a little under the weather."
+   },
+   "sub": {
+    "main": "I'm a little under the weather.",
+    "mean": "몸이 좀 안 좋아"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "under the weather",
+    "line1": "언더 더 웨더 = 몸이 좀 안 좋은",
+    "line2": "감기 기운, 컨디션 난조"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "언더 더 웨더는 몸이 좀 안 좋은 상태예요"
+   },
+   "sub": {
+    "main": "under the weather는\n‘몸이 좀 안 좋은’ 상태예요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘날씨 아래’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "날씨 얘기가 아니에요"
+   },
+   "sub": {
+    "main": "날씨 얘기가\n아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "가벼운 몸살 = under the weather"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "크게 아픈 게 아니라 좀 안 좋을 때 써요"
+   },
+   "sub": {
+    "main": "크게 아픈 게 아니라\n‘좀 안 좋을’ 때 써요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "언더 더는 언더더 한 번에"
+   },
+   "sub": {
+    "main": "under the는\n‘언더더’ 한 번에"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "I'm a little",
+     "under the",
+     "weather."
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "I'm a little under the weather.",
+    "pron": "아임어리틀·언더더·웨더"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'm a little under the weather."
+   },
+   "sub": {
+    "main": "I'm a little under the weather.",
+    "pron": "아임 어 리틀 언더더 웨더"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'm a little under the weather."
+   },
+   "sub": {
+    "main": "I'm a little under the weather.",
+    "pron": "아임 어 리틀 언더더 웨더"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'm a little under the weather."
+   },
+   "sub": {
+    "main": "I'm a little under the weather.",
+    "pron": "아임 어 리틀 언더더 웨더"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'm a little under the weather."
+   },
+   "sub": {
+    "main": "I'm a little under the weather.",
+    "pron": "아임 어 리틀 언더더 웨더",
+    "mean": "몸이 좀 안 좋아"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.4,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Oh no! Get some rest."
+   },
+   "sub": {
+    "main": "Oh no! Get some rest.",
+    "pron": "오 노! 겟 썸 레스트",
+    "mean": "저런! 푹 쉬어"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.9,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “under the weather” 무슨 뜻?",
+  "a": {
+   "text": "몸이 좀 안 좋아",
+   "pron": "컨디션 저하"
+  },
+  "b": {
+   "text": "날씨 아래에 있어",
+   "pron": "(직역) 날씨 밑에 있어"
+  }
+ },
+ "answerCard": {
+  "text": "I'm a little under the weather.",
+  "pron": "아임 어 리틀 언더 더 웨더"
+ }
+}

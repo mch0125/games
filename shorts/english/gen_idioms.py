@@ -8,7 +8,7 @@ MENU = {"cafe":[["COFFEE","$4"],["LATTE","$5"],["MUFFIN","$3"]],
         "hotel":[["CHECK-IN","3 PM"],["CHECK-OUT","11 AM"],["WI-FI","FREE"]]}
 say = lambda who, lang, text: {"who": who, "lang": lang, "text": text}
 
-def ep(id, theme, src, idiom, setup, hook, qnarr, A, B, wrong, react, word, word_narr, bad, good, tip, slow, rep, final_mean, reply):
+def ep(id, theme, src, idiom, setup, hook, qnarr, A, B, wrong, react, word, word_narr, bad, good, tip, slow, rep, final_mean, reply, **extra):
     beats = [
       {"scene":"wide","pre":0.4,"hold":0.3,"say":say("cat","en",setup[0]),"sub":{"main":setup[0],"pron":setup[1],"mean":setup[2]}},
       {"scene":"wide","pre":0.1,"hold":0.7,"say":say("penguin","en",hook[0]),"sub":{"main":hook[0],"pron":hook[1]}},
@@ -38,6 +38,12 @@ def ep(id, theme, src, idiom, setup, hook, qnarr, A, B, wrong, react, word, word
     d = {"id":id,"theme":theme,"menu":MENU.get(theme),"header":[f"{src}에 자주 나오는 표현", f"“{idiom[1]}” 무슨 뜻?"],"beats":beats,
          "quiz":{"title":f"Q. “{idiom[1]}” 무슨 뜻?","a":{"text":A[0],"pron":A[1]},"b":{"text":B[0],"pron":B[1]}},
          "answerCard":{"text":idiom[0],"pron":idiom[2]}}
+    if extra.pop("tight", False):  # 60초 넘는 편: 쉬는 구간 줄이기
+        for b in d["beats"]:
+            if "hold" in b: b["hold"] = round(max(0.2, b["hold"] - 0.2), 2)
+            if b.get("pre", 0) > 0.3: b["pre"] = 0.3
+    d.update(extra)
+    if d.get("menu") is None: d.pop("menu")
     json.dump(d, open(OUT+id+".json","w",encoding="utf-8"), ensure_ascii=False, indent=1)
 
 ep("idiom01","home","미드",["I'm all ears.","I'm all ears","아임 올 이어즈"],
@@ -119,3 +125,163 @@ ep("idiom05","cinema","영드",["It's not my cup of tea.","not my cup of tea","�
    [["It's not","my","cup of","tea."],"잇츠낫·마이·커퍼브·티"],"잇츠 낫 마이 커퍼브 티",
    "내 취향은 아니야",
    ["Fair enough!","페어 이너프!","그럴 수 있지!"])
+
+ep("idiom06","diner","미드",["It's on the house!","It's on the house","잇츠 온 더 하우스"],
+   ["We didn't order this dessert.","위 디든트 오더 디스 디저트","이 디저트 안 시켰는데요"],
+   ["It's on the house!","잇츠 온 더 하우스!"],
+   ["“It's on the house”\n무슨 뜻일까요?","잇츠 온 더 하우스, 무슨 뜻일까요?"],
+   ["서비스예요, 공짜!","가게에서 드리는 것"],["지붕 위에 있어요","(직역) 집 위에 있어요"],
+   ["On the house? On the roof?","온 더 하우스? 온 더 루프?","집 위에요? 지붕 위에요?"],
+   ["No, I mean it's free!","노, 아이 민 잇츠 프리!","아니요, 공짜라고요!"],
+   ["on the house","온 더 하우스 = 가게가 내는","house = 가게, 식당"],
+   ["on the house는\n‘가게가 쏜다’는 뜻이에요","온 더 하우스는 가게가 쏜다는 뜻이에요"],
+   ["직역 ‘지붕 위에 있어요’ → 오해!","지붕 위에 있다는 게\n아니에요","지붕 위에 있다는 게 아니에요"],
+   ["친구가 살 땐 = It's on me","친구끼리 ‘내가 쏠게’는\n‘잇츠 온 미’","친구끼리 내가 쏠게는 잇츠 온 미"],
+   ["on the house는\n‘온더 하우스’ 한 번에","온 더 하우스는 온더 하우스 한 번에"],
+   [["It's","on the","house!"],"잇츠·온더·하우스"],"잇츠 온더 하우스!",
+   "서비스예요!",
+   ["Wow, thank you so much!","와우, 땡큐 쏘 머치!","와, 정말 감사해요!"])
+
+ep("idiom07","office","미드",["Hang in there!","Hang in there","행 인 데어!"],
+   ["I have so much work to do.","아이 해브 쏘 머치 워크 투 두","할 일이 너무 많아"],
+   ["Hang in there!","행 인 데어!"],
+   ["“Hang in there”\n무슨 뜻일까요?","행 인 데어, 무슨 뜻일까요?"],
+   ["조금만 버텨, 힘내!","응원하는 말"],["거기 매달려 있어","(직역) 거기에 매달려"],
+   ["Hang? Like a monkey?","행? 라이크 어 멍키?","매달리라고? 원숭이처럼?"],
+   ["No, I mean don't give up!","노, 아이 민 돈 기브 업!","아니, 포기하지 말라고!"],
+   ["hang in there","행 인 데어 = 조금만 버텨","힘들어도 놓지 말고 버티기"],
+   ["hang in there는\n‘조금만 버텨, 힘내’예요","행 인 데어는 조금만 버텨, 힘내라는 뜻이에요"],
+   ["직역 ‘거기 매달려 있어’ → 오해!","진짜 매달리라는 게\n아니에요","진짜 매달리라는 게 아니에요"],
+   ["지친 친구에게 = Hang in there!","지친 친구를\n응원할 때 써요","지친 친구를 응원할 때 써요"],
+   ["hang in은\n‘행인’처럼 이어서","행 인은 행인처럼 이어서"],
+   [["Hang in","there!"],"행인·데어"],"행인 데어!",
+   "조금만 버텨, 힘내!",
+   ["Thanks, I needed that.","땡스, 아이 니디드 댓","고마워, 힘이 난다"], sign="MEETING ROOM")
+
+ep("idiom08","cafe","미드",["Spill the tea!","Spill the tea","스필 더 티!"],
+   ["Guess what I heard today!","게스 왓 아이 허드 투데이!","오늘 내가 뭘 들었게!"],
+   ["Ooh, spill the tea!","우, 스필 더 티!"],
+   ["“Spill the tea”\n무슨 뜻일까요?","스필 더 티, 무슨 뜻일까요?"],
+   ["썰 풀어 봐!","가십 얘기해 봐"],["차를 쏟아!","(직역) 차를 엎질러"],
+   ["Spill it? But it's still hot!","스필 잇? 벗 잇츠 스틸 핫!","쏟으라고? 아직 뜨거운데!"],
+   ["No, I mean tell me the gossip!","노, 아이 민 텔 미 더 가십!","아니, 그 얘기 해 보라고!"],
+   ["spill the tea","스필 더 티 = 썰 풀다","tea = 가십, 소문 (슬랭)"],
+   ["spill the tea는\n‘썰 풀어 봐’라는 뜻이에요","스필 더 티는 썰 풀어 봐라는 뜻이에요"],
+   ["직역 ‘차를 쏟아’ → 오해!","진짜 차를 쏟으라는 게\n아니에요","진짜 차를 쏟으라는 게 아니에요"],
+   ["궁금한 얘기 = Spill the tea!","친구의 가십이\n궁금할 때 써요","친구의 가십이 궁금할 때 써요"],
+   ["spill the는\n‘스필더’ 한 번에","스필 더는 스필더 한 번에"],
+   [["Spill the","tea!"],"스필더·티"],"스필더 티!",
+   "썰 풀어 봐!",
+   ["Okay, you won't believe this…","오케이, 유 원트 빌리브 디스…","좋아, 이거 들으면 놀랄걸…"])
+
+ep("idiom09","hallway","미드",["I'm down!","I'm down","아임 다운!"],
+   ["Want to grab pizza tonight?","원트 투 그랩 피자 투나잇?","오늘 밤에 피자 먹을래?"],
+   ["Sure, I'm down!","슈어, 아임 다운!"],
+   ["“I'm down”\n무슨 뜻일까요?","아임 다운, 무슨 뜻일까요?"],
+   ["좋아, 나도 갈래!","제안에 찬성"],["나 우울해","(직역) 나 다운됐어"],
+   ["Down? Are you feeling sad?","다운? 아 유 필링 새드?","다운? 너 우울해?"],
+   ["No! I mean I'm in!","노! 아이 민 아임 인!","아니! 나도 낀다고!"],
+   ["I'm down","아임 다운 = 나 콜, 좋아","I'm down for it도 같은 뜻"],
+   ["I'm down은\n‘좋아, 나도 할래’라는 뜻이에요","아임 다운은 좋아, 나도 할래라는 뜻이에요"],
+   ["‘우울해’는 I'm feeling down","‘우울해’는\n‘아임 필링 다운’이에요","우울해는 아임 필링 다운이에요"],
+   ["제안에 콜! = I'm down","놀자는 제안에\n‘콜!’ 할 때 써요","놀자는 제안에 콜 할 때 써요"],
+   ["I'm down은\n짧고 경쾌하게","아임 다운은 짧고 경쾌하게"],
+   [["I'm","down!"],"아임·다운"],"아임 다운!",
+   "좋아, 나도 갈래!",
+   ["Great! Let's go at seven.","그레잇! 렛츠 고 앳 세븐","좋아! 7시에 가자"])
+
+ep("idiom10","park","미드",["It cost an arm and a leg.","an arm and a leg","잇 코스트 언 암 앤 어 레그"],
+   ["Nice bike! Was it expensive?","나이스 바이크! 워즈 잇 익스펜시브?","자전거 멋지다! 비쌌어?"],
+   ["Yeah, it cost an arm and a leg.","예, 잇 코스트 언 암 앤 어 레그"],
+   ["“an arm and a leg”\n무슨 뜻일까요?","언 암 앤 어 레그, 무슨 뜻일까요?"],
+   ["엄청 비쌌어","큰돈이 들었다"],["팔다리를 잃었어","(직역) 팔 하나 다리 하나 들었어"],
+   ["What? But your arms are right there!","왓? 벗 유어 암즈 아 라잇 데어!","뭐? 팔 멀쩡히 있잖아!"],
+   ["No, I mean it was super expensive!","노, 아이 민 잇 워즈 수퍼 익스펜시브!","아니, 엄청 비쌌다고!"],
+   ["an arm and a leg","언 암 앤 어 레그 = 엄청난 돈","팔다리만큼 아까운 값"],
+   ["an arm and a leg는\n‘엄청난 돈’이라는 뜻이에요","언 암 앤 어 레그는 엄청난 돈이라는 뜻이에요"],
+   ["직역 ‘팔다리를 잃었어’ → 오해!","진짜 팔다리를 잃은 게\n아니에요","진짜 팔다리를 잃은 게 아니에요"],
+   ["비싼 물건 = cost an arm and a leg","‘엄청 비쌌어’를\n재밌게 말할 때 써요","엄청 비쌌어를 재밌게 말할 때 써요"],
+   ["an arm and a leg는\n‘어나맨어 레그’처럼","언 암 앤 어 레그는 어나맨어 레그처럼 이어서"],
+   [["It cost","an arm","and a leg."],"잇코스트·어남·앤어레그"],"잇 코스트 어나맨어 레그",
+   "엄청 비쌌어",
+   ["Wow, it looks worth it!","와우, 잇 룩스 워쓰 잇!","와, 그럴 만해 보여!"], tight=True)
+
+ep("idiom11","home","미드",["I'm a little under the weather.","under the weather","아임 어 리틀 언더 더 웨더"],
+   ["You look tired. Are you okay?","유 룩 타이어드. 아 유 오케이?","피곤해 보여. 괜찮아?"],
+   ["I'm a little under the weather.","아임 어 리틀 언더 더 웨더"],
+   ["“under the weather”\n무슨 뜻일까요?","언더 더 웨더, 무슨 뜻일까요?"],
+   ["몸이 좀 안 좋아","컨디션 저하"],["날씨 아래에 있어","(직역) 날씨 밑에 있어"],
+   ["Under the weather? It's sunny today!","언더 더 웨더? 잇츠 써니 투데이!","날씨 아래? 오늘 맑은데!"],
+   ["No, I mean I feel sick.","노, 아이 민 아이 필 씩","아니, 몸이 안 좋다고."],
+   ["under the weather","언더 더 웨더 = 몸이 좀 안 좋은","감기 기운, 컨디션 난조"],
+   ["under the weather는\n‘몸이 좀 안 좋은’ 상태예요","언더 더 웨더는 몸이 좀 안 좋은 상태예요"],
+   ["직역 ‘날씨 아래’ → 오해!","날씨 얘기가\n아니에요","날씨 얘기가 아니에요"],
+   ["가벼운 몸살 = under the weather","크게 아픈 게 아니라\n‘좀 안 좋을’ 때 써요","크게 아픈 게 아니라 좀 안 좋을 때 써요"],
+   ["under the는\n‘언더더’ 한 번에","언더 더는 언더더 한 번에"],
+   [["I'm a little","under the","weather."],"아임어리틀·언더더·웨더"],"아임 어 리틀 언더더 웨더",
+   "몸이 좀 안 좋아",
+   ["Oh no! Get some rest.","오 노! 겟 썸 레스트","저런! 푹 쉬어"])
+
+ep("idiom12","library","미드",["Let's call it a day.","call it a day","렛츠 콜 잇 어 데이"],
+   ["Should we keep studying?","슈드 위 킵 스터딩?","공부 더 할까?"],
+   ["Nah, let's call it a day.","나, 렛츠 콜 잇 어 데이"],
+   ["“call it a day”\n무슨 뜻일까요?","콜 잇 어 데이, 무슨 뜻일까요?"],
+   ["오늘은 여기까지 하자","일을 마무리"],["그걸 하루라고 부르자","(직역) 그것을 하루라 불러"],
+   ["Call it a day? But it's night now!","콜 잇 어 데이? 벗 잇츠 나잇 나우!","‘데이’라고? 지금 밤인데!"],
+   ["No, I mean let's stop for today.","노, 아이 민 렛츠 스탑 포 투데이","아니, 오늘은 그만하자고."],
+   ["call it a day","콜 잇 어 데이 = 오늘은 끝!","일·공부를 마무리할 때"],
+   ["call it a day는\n‘오늘은 여기까지’라는 뜻이에요","콜 잇 어 데이는 오늘은 여기까지라는 뜻이에요"],
+   ["직역 ‘하루라고 부르자’ → 오해!","‘하루라고 부르자’가\n아니에요","하루라고 부르자가 아니에요"],
+   ["마무리할 때 = Let's call it a day","일이나 공부를\n끝낼 때 써요","일이나 공부를 끝낼 때 써요"],
+   ["call it a는\n‘콜리러’처럼 이어서","콜 잇 어는 콜리러처럼 이어서"],
+   [["Let's","call it a","day."],"렛츠·콜리러·데이"],"렛츠 콜리러 데이",
+   "오늘은 여기까지 하자",
+   ["Good idea. I'm exhausted.","굿 아이디어. 아임 이그저스티드","좋아, 나 완전 지쳤어"])
+
+ep("idiom13","funfair","미드",["I'm getting cold feet.","cold feet","아임 게팅 콜드 핏"],
+   ["Ready for the roller coaster?","레디 포 더 롤러 코스터?","롤러코스터 탈 준비 됐어?"],
+   ["Hmm, I'm getting cold feet.","흠, 아임 게팅 콜드 핏"],
+   ["“cold feet”\n무슨 뜻일까요?","콜드 핏, 무슨 뜻일까요?"],
+   ["갑자기 겁나","막판에 망설임"],["발이 시려","(직역) 발이 차가워져"],
+   ["Cold feet? Put on some socks!","콜드 핏? 풋 온 썸 싹스!","발이 시려? 양말 신어!"],
+   ["No, I mean I'm scared now!","노, 아이 민 아임 스케어드 나우!","아니, 갑자기 무섭다고!"],
+   ["cold feet","콜드 핏 = 막판에 겁먹음","도전 직전의 망설임"],
+   ["get cold feet는\n막판에 겁나서 망설이는 거예요","겟 콜드 핏은 막판에 겁나서 망설이는 거예요"],
+   ["직역 ‘발이 시려’ → 오해!","발이 시리다는 게\n아니에요","발이 시리다는 게 아니에요"],
+   ["직전에 망설일 때 = get cold feet","중요한 일 직전에\n겁날 때 써요","중요한 일 직전에 겁날 때 써요"],
+   ["getting은\n‘게링’처럼 부드럽게","게팅은 게링처럼 부드럽게"],
+   [["I'm getting","cold","feet."],"아임게링·콜드·핏"],"아임 게링 콜드 핏",
+   "갑자기 겁나",
+   ["Don't worry, I'll ride with you!","돈 워리, 아일 라이드 위드 유!","걱정 마, 같이 타 줄게!"])
+
+ep("idiom14","home","미드",["I'm going to hit the sack.","hit the sack","아임 고잉 투 힛 더 쌕"],
+   ["Want to watch one more episode?","원트 투 워치 원 모어 에피소드?","한 편 더 볼래?"],
+   ["Nah, I'm going to hit the sack.","나, 아임 고잉 투 힛 더 쌕"],
+   ["“hit the sack”\n무슨 뜻일까요?","힛 더 쌕, 무슨 뜻일까요?"],
+   ["이제 자러 갈래","잠자리에 듦"],["자루를 칠 거야","(직역) 자루를 때려"],
+   ["Hit a sack? Like boxing?","힛 어 쌕? 라이크 복싱?","자루를 친다고? 권투처럼?"],
+   ["No, I mean I'm going to bed!","노, 아이 민 아임 고잉 투 베드!","아니, 자러 간다고!"],
+   ["hit the sack","힛 더 쌕 = 자러 가다","sack = 옛날 짚 매트리스"],
+   ["hit the sack은\n‘자러 가다’라는 뜻이에요","힛 더 쌕은 자러 가다라는 뜻이에요"],
+   ["직역 ‘자루를 쳐’ → 오해!","자루를 때린다는 게\n아니에요","자루를 때린다는 게 아니에요"],
+   ["잘 시간 = hit the sack","‘나 잘게’를\n편하게 말할 때 써요","나 잘게를 편하게 말할 때 써요"],
+   ["hit the는\n‘히더’처럼 이어서","힛 더는 히더처럼 이어서"],
+   [["I'm going to","hit the","sack."],"아임고잉투·히더·쌕"],"아임 고잉 투 히더 쌕",
+   "이제 자러 갈래",
+   ["Okay, good night!","오케이, 굿 나잇!","그래, 잘 자!"], night=True)
+
+ep("idiom15","gym","미드",["Once in a blue moon.","once in a blue moon","원스 인 어 블루 문"],
+   ["Do you come to the gym often?","두 유 컴 투 더 짐 오픈?","헬스장 자주 와?"],
+   ["Ha, once in a blue moon.","하, 원스 인 어 블루 문"],
+   ["“once in a blue moon”\n무슨 뜻일까요?","원스 인 어 블루 문, 무슨 뜻일까요?"],
+   ["아주 가끔","거의 안 함"],["파란 달이 뜰 때","(직역) 파란 달에 한 번"],
+   ["A blue moon? Where?","어 블루 문? 웨어?","파란 달? 어디?"],
+   ["No, I mean almost never!","노, 아이 민 올모스트 네버!","아니, 거의 안 온다고!"],
+   ["blue moon","블루 문 = 아주 드문 일","한 달에 보름달이 두 번 뜰 때"],
+   ["once in a blue moon은\n‘아주 가끔’이라는 뜻이에요","원스 인 어 블루 문은 아주 가끔이라는 뜻이에요"],
+   ["직역 ‘파란 달이 뜰 때’ → 오해!","진짜 파란 달 얘기가\n아니에요","진짜 파란 달 얘기가 아니에요"],
+   ["드문 일 = once in a blue moon","‘거의 안 해’를\n재밌게 말할 때 써요","거의 안 해를 재밌게 말할 때 써요"],
+   ["once in a는\n‘원신어’처럼 이어서","원스 인 어는 원신어처럼 이어서"],
+   [["Once in a","blue","moon."],"원신어·블루·문"],"원신어 블루 문",
+   "아주 가끔",
+   ["Ha! Me too, honestly.","하! 미 투, 어니스틀리","하! 사실 나도 그래"])
