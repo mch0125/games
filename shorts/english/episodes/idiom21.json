@@ -1,0 +1,366 @@
+{
+ "id": "idiom21",
+ "theme": "home",
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“sleep on it” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.4,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Should I take this job offer?"
+   },
+   "sub": {
+    "main": "Should I take this job offer?",
+    "pron": "슈드 아이 테이크 디스 잡 오퍼?",
+    "mean": "이 일자리 제안 받을까?"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.7,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Why don't you sleep on it?"
+   },
+   "sub": {
+    "main": "Why don't you sleep on it?",
+    "pron": "와이 돈츄 슬립 온 잇?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "슬립 온 잇, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“sleep on it”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“sleep on it”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Sleep on it? On the paper?"
+   },
+   "sub": {
+    "main": "Sleep on it? On the paper?",
+    "pron": "슬립 온 잇? 온 더 페이퍼?",
+    "mean": "그 위에서 자라고? 서류 위에서?"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.5,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean think about it overnight!"
+   },
+   "sub": {
+    "main": "No, I mean think about it overnight!",
+    "pron": "노, 아이 민 띵크 어바웃 잇 오버나잇!",
+    "mean": "아니, 하룻밤 생각해 보라고!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "Sleep on it."
+   },
+   "sub": {
+    "main": "Sleep on it.",
+    "mean": "하룻밤 생각해 봐"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "sleep on it",
+    "line1": "슬립 온 잇 = 하룻밤 생각해 보다",
+    "line2": "중요한 결정 전에"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "슬립 온 잇은 하룻밤 생각해 보다라는 뜻이에요"
+   },
+   "sub": {
+    "main": "sleep on it은\n‘하룻밤 생각해 보다’예요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘그 위에서 자’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "서류 위에서 자라는 게 아니에요"
+   },
+   "sub": {
+    "main": "서류 위에서\n자라는 게 아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "생각해 볼게 = Let me sleep on it"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "생각 좀 해 볼게는 렛 미 슬립 온 잇"
+   },
+   "sub": {
+    "main": "‘생각 좀 해 볼게’는\n‘렛 미 슬립 온 잇’"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "온 잇은 오닛처럼 이어서"
+   },
+   "sub": {
+    "main": "on it은\n‘오닛’처럼 이어서"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "Sleep",
+     "on it."
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "Sleep on it.",
+    "pron": "슬립·오닛"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Sleep on it."
+   },
+   "sub": {
+    "main": "Sleep on it.",
+    "pron": "슬립 오닛"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Sleep on it."
+   },
+   "sub": {
+    "main": "Sleep on it.",
+    "pron": "슬립 오닛"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Sleep on it."
+   },
+   "sub": {
+    "main": "Sleep on it.",
+    "pron": "슬립 오닛"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Sleep on it."
+   },
+   "sub": {
+    "main": "Sleep on it.",
+    "pron": "슬립 오닛",
+    "mean": "하룻밤 생각해 봐"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.4,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Okay, I will. Thanks!"
+   },
+   "sub": {
+    "main": "Okay, I will. Thanks!",
+    "pron": "오케이, 아이 윌. 땡스!",
+    "mean": "그래, 그럴게. 고마워!"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.9,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “sleep on it” 무슨 뜻?",
+  "a": {
+   "text": "하룻밤 생각해 봐",
+   "pron": "급하게 정하지 말기"
+  },
+  "b": {
+   "text": "그 위에서 자",
+   "pron": "(직역) 그것 위에서 자"
+  }
+ },
+ "answerCard": {
+  "text": "Sleep on it.",
+  "pron": "슬립 온 잇"
+ },
+ "night": true
+}

@@ -1,0 +1,367 @@
+{
+ "id": "idiom22",
+ "theme": "gym",
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“get the ball rolling” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.4,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "When should we start the workout?"
+   },
+   "sub": {
+    "main": "When should we start the workout?",
+    "pron": "웬 슈드 위 스타트 더 워크아웃?",
+    "mean": "운동 언제 시작할까?"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.7,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Right now. Let's get the ball rolling!"
+   },
+   "sub": {
+    "main": "Right now. Let's get the ball rolling!",
+    "pron": "라잇 나우. 렛츠 겟 더 볼 롤링!"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "렛츠 겟 더 볼 롤링, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“get the ball rolling”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“get the ball rolling”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Roll a ball? Is this bowling?"
+   },
+   "sub": {
+    "main": "Roll a ball? Is this bowling?",
+    "pron": "롤 어 볼? 이즈 디스 볼링?",
+    "mean": "공 굴리기? 볼링 하는 거야?"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.5,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean let's start now!"
+   },
+   "sub": {
+    "main": "No, I mean let's start now!",
+    "pron": "노, 아이 민 렛츠 스타트 나우!",
+    "mean": "아니, 지금 시작하자고!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "Let's get the ball rolling!"
+   },
+   "sub": {
+    "main": "Let's get the ball rolling!",
+    "mean": "자, 시작하자!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "get the ball rolling",
+    "line1": "겟 더 볼 롤링 = 시작하다",
+    "line2": "멈춰 있던 일을 움직이게"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "겟 더 볼 롤링은 일을 시작하다라는 뜻이에요"
+   },
+   "sub": {
+    "main": "get the ball rolling은\n‘일을 시작하다’예요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘공을 굴리자’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "진짜 공을 굴리자는 게 아니에요"
+   },
+   "sub": {
+    "main": "진짜 공을 굴리자는 게\n아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "시작 신호 = Let's get the ball rolling"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "회의나 일을 시작할 때 써요"
+   },
+   "sub": {
+    "main": "회의나 일을\n시작할 때 써요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "겟 더는 게더처럼 이어서"
+   },
+   "sub": {
+    "main": "get the는\n‘게더’처럼 이어서"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "Let's",
+     "get the",
+     "ball",
+     "rolling!"
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "Let's get the ball rolling!",
+    "pron": "렛츠·게더·볼·롤링"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Let's get the ball rolling!"
+   },
+   "sub": {
+    "main": "Let's get the ball rolling!",
+    "pron": "렛츠 게더 볼 롤링!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Let's get the ball rolling!"
+   },
+   "sub": {
+    "main": "Let's get the ball rolling!",
+    "pron": "렛츠 게더 볼 롤링!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Let's get the ball rolling!"
+   },
+   "sub": {
+    "main": "Let's get the ball rolling!",
+    "pron": "렛츠 게더 볼 롤링!"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Let's get the ball rolling!"
+   },
+   "sub": {
+    "main": "Let's get the ball rolling!",
+    "pron": "렛츠 게더 볼 롤링!",
+    "mean": "자, 시작하자!"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.4,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Okay, ten push-ups first!"
+   },
+   "sub": {
+    "main": "Okay, ten push-ups first!",
+    "pron": "오케이, 텐 푸쉬업스 퍼스트!",
+    "mean": "좋아, 팔굽혀펴기 10개부터!"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.9,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “get the ball rolling” 무슨 뜻?",
+  "a": {
+   "text": "자, 시작하자!",
+   "pron": "일을 시작하다"
+  },
+  "b": {
+   "text": "공을 굴리자!",
+   "pron": "(직역) 공이 굴러가게 하자"
+  }
+ },
+ "answerCard": {
+  "text": "Let's get the ball rolling!",
+  "pron": "렛츠 겟 더 볼 롤링!"
+ }
+}

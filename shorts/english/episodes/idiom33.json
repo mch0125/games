@@ -1,0 +1,380 @@
+{
+ "id": "idiom33",
+ "theme": "cafe",
+ "menu": [
+  [
+   "COFFEE",
+   "$4"
+  ],
+  [
+   "LATTE",
+   "$5"
+  ],
+  [
+   "MUFFIN",
+   "$3"
+  ]
+ ],
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“grapevine” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.3,
+   "hold": 0.2,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "How did you know about my new job?"
+   },
+   "sub": {
+    "main": "How did you know about my new job?",
+    "pron": "하우 디쥬 노우 어바웃 마이 뉴 잡?",
+    "mean": "내 새 직장 얘기 어떻게 알았어?"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "I heard it through the grapevine."
+   },
+   "sub": {
+    "main": "I heard it through the grapevine.",
+    "pron": "아이 허드 잇 쓰루 더 그레이프바인"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "아이 허드 잇 쓰루 더 그레이프바인, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“grapevine”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“grapevine”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Grapes? Do grapes talk?"
+   },
+   "sub": {
+    "main": "Grapes? Do grapes talk?",
+    "pron": "그레이프스? 두 그레이프스 토크?",
+    "mean": "포도? 포도가 말을 해?"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean I heard a rumor!"
+   },
+   "sub": {
+    "main": "No, I mean I heard a rumor!",
+    "pron": "노, 아이 민 아이 허드 어 루머!",
+    "mean": "아니, 소문으로 들었다고!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "I heard it through the grapevine."
+   },
+   "sub": {
+    "main": "I heard it through the grapevine.",
+    "mean": "소문으로 들었어"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "grapevine",
+    "line1": "그레이프바인 = 소문, 입소문",
+    "line2": "포도 덩굴처럼 퍼지는 소식"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "쓰루 더 그레이프바인은 소문으로라는 뜻이에요"
+   },
+   "sub": {
+    "main": "through the grapevine은\n‘소문으로’라는 뜻이에요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘포도 덩굴로’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "포도가 알려 준 게 아니에요"
+   },
+   "sub": {
+    "main": "포도가 알려 준 게\n아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "건너 들은 얘기 = through the grapevine"
+   },
+   "pre": 0.2,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "누가 말했는지 모를 때 써요"
+   },
+   "sub": {
+    "main": "누가 말했는지 모를 때\n써요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "허드 잇은 허딧처럼 이어서"
+   },
+   "sub": {
+    "main": "heard it은\n‘허딧’처럼 이어서"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "I heard it",
+     "through the",
+     "grapevine."
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "I heard it through the grapevine.",
+    "pron": "아이허딧·쓰루더·그레이프바인"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I heard it through the grapevine."
+   },
+   "sub": {
+    "main": "I heard it through the grapevine.",
+    "pron": "아이 허딧 쓰루더 그레이프바인"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I heard it through the grapevine."
+   },
+   "sub": {
+    "main": "I heard it through the grapevine.",
+    "pron": "아이 허딧 쓰루더 그레이프바인"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.6,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I heard it through the grapevine."
+   },
+   "sub": {
+    "main": "I heard it through the grapevine.",
+    "pron": "아이 허딧 쓰루더 그레이프바인"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.2,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I heard it through the grapevine."
+   },
+   "sub": {
+    "main": "I heard it through the grapevine.",
+    "pron": "아이 허딧 쓰루더 그레이프바인",
+    "mean": "소문으로 들었어"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.2,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "News travels fast!"
+   },
+   "sub": {
+    "main": "News travels fast!",
+    "pron": "뉴스 트래블즈 패스트!",
+    "mean": "소문 진짜 빠르다!"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.7,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “grapevine” 무슨 뜻?",
+  "a": {
+   "text": "소문으로 들었어",
+   "pron": "건너건너 들음"
+  },
+  "b": {
+   "text": "포도 덩굴로 들었어",
+   "pron": "(직역) 포도나무를 통해"
+  }
+ },
+ "answerCard": {
+  "text": "I heard it through the grapevine.",
+  "pron": "아이 허드 잇 쓰루 더 그레이프바인"
+ }
+}

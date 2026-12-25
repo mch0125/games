@@ -1,0 +1,366 @@
+{
+ "id": "idiom30",
+ "theme": "gym",
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“when pigs fly” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.4,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Will you go running every morning?"
+   },
+   "sub": {
+    "main": "Will you go running every morning?",
+    "pron": "윌 유 고 러닝 에브리 모닝?",
+    "mean": "매일 아침 달리기 할 거야?"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.7,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Ha, when pigs fly!"
+   },
+   "sub": {
+    "main": "Ha, when pigs fly!",
+    "pron": "하, 웬 픽스 플라이!"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "웬 픽스 플라이, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“when pigs fly”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“when pigs fly”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Pigs can fly? Where?"
+   },
+   "sub": {
+    "main": "Pigs can fly? Where?",
+    "pron": "픽스 캔 플라이? 웨어?",
+    "mean": "돼지가 날아? 어디서?"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.5,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean never!"
+   },
+   "sub": {
+    "main": "No, I mean never!",
+    "pron": "노, 아이 민 네버!",
+    "mean": "아니, 절대 안 한다고!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "When pigs fly!"
+   },
+   "sub": {
+    "main": "When pigs fly!",
+    "mean": "절대 그럴 일 없어"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "when pigs fly",
+    "line1": "웬 픽스 플라이 = 절대 안 돼",
+    "line2": "돼지가 날 리 없으니까"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "웬 픽스 플라이는 절대 그럴 일 없다는 뜻이에요"
+   },
+   "sub": {
+    "main": "when pigs fly는\n‘절대 그럴 일 없어’예요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘돼지가 날 때’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "진짜 돼지가 나는 게 아니에요"
+   },
+   "sub": {
+    "main": "진짜 돼지가\n나는 게 아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "절대 불가 = when pigs fly"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "그럴 일 없어를 재밌게 말할 때 써요"
+   },
+   "sub": {
+    "main": "‘그럴 일 없어’를\n재밌게 말할 때 써요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "픽스 플라이는 한 번에"
+   },
+   "sub": {
+    "main": "pigs fly는\n‘픽스플라이’ 한 번에"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "When",
+     "pigs",
+     "fly!"
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "When pigs fly!",
+    "pron": "웬·픽스·플라이"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "When pigs fly!"
+   },
+   "sub": {
+    "main": "When pigs fly!",
+    "pron": "웬 픽스 플라이!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "When pigs fly!"
+   },
+   "sub": {
+    "main": "When pigs fly!",
+    "pron": "웬 픽스 플라이!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "When pigs fly!"
+   },
+   "sub": {
+    "main": "When pigs fly!",
+    "pron": "웬 픽스 플라이!"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "When pigs fly!"
+   },
+   "sub": {
+    "main": "When pigs fly!",
+    "pron": "웬 픽스 플라이!",
+    "mean": "절대 그럴 일 없어!"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.4,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Haha, I knew it!"
+   },
+   "sub": {
+    "main": "Haha, I knew it!",
+    "pron": "하하, 아이 뉴 잇!",
+    "mean": "하하, 그럴 줄 알았어!"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.9,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “when pigs fly” 무슨 뜻?",
+  "a": {
+   "text": "절대 그럴 일 없어",
+   "pron": "불가능한 일"
+  },
+  "b": {
+   "text": "돼지가 날 때 할게",
+   "pron": "(직역) 돼지가 날면"
+  }
+ },
+ "answerCard": {
+  "text": "When pigs fly!",
+  "pron": "웬 픽스 플라이!"
+ }
+}

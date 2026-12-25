@@ -1,0 +1,367 @@
+{
+ "id": "idiom32",
+ "theme": "office",
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“rain check” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.4,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Want to have dinner tonight?"
+   },
+   "sub": {
+    "main": "Want to have dinner tonight?",
+    "pron": "원트 투 해브 디너 투나잇?",
+    "mean": "오늘 저녁 같이 먹을래?"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.7,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Sorry, I'll take a rain check."
+   },
+   "sub": {
+    "main": "Sorry, I'll take a rain check.",
+    "pron": "쏘리, 아일 테이크 어 레인 첵"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "아일 테이크 어 레인 첵, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“rain check”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“rain check”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Rain check? It's not raining!"
+   },
+   "sub": {
+    "main": "Rain check? It's not raining!",
+    "pron": "레인 첵? 잇츠 낫 레이닝!",
+    "mean": "비 확인? 지금 비 안 오는데!"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.5,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean maybe next time!"
+   },
+   "sub": {
+    "main": "No, I mean maybe next time!",
+    "pron": "노, 아이 민 메이비 넥스트 타임!",
+    "mean": "아니, 다음에 하자고!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "I'll take a rain check."
+   },
+   "sub": {
+    "main": "I'll take a rain check.",
+    "mean": "다음에 할게"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "rain check",
+    "line1": "레인 첵 = 다음 기회",
+    "line2": "비로 취소된 경기의 다음 입장권"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "테이크 어 레인 첵은 다음에 할게라는 뜻이에요"
+   },
+   "sub": {
+    "main": "take a rain check은\n‘다음에 할게’라는 뜻이에요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘비 확인할게’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "날씨를 확인한다는 게 아니에요"
+   },
+   "sub": {
+    "main": "날씨를 확인한다는 게\n아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "부드러운 거절 = I'll take a rain check"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "거절하면서도 다음을 약속할 때 써요"
+   },
+   "sub": {
+    "main": "거절하면서도\n다음을 약속할 때 써요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "테이크 어는 테이커처럼 이어서"
+   },
+   "sub": {
+    "main": "take a는\n‘테이커’처럼 이어서"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "I'll",
+     "take a",
+     "rain check."
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "I'll take a rain check.",
+    "pron": "아일·테이커·레인첵"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'll take a rain check."
+   },
+   "sub": {
+    "main": "I'll take a rain check.",
+    "pron": "아일 테이커 레인 첵"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'll take a rain check."
+   },
+   "sub": {
+    "main": "I'll take a rain check.",
+    "pron": "아일 테이커 레인 첵"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'll take a rain check."
+   },
+   "sub": {
+    "main": "I'll take a rain check.",
+    "pron": "아일 테이커 레인 첵"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'll take a rain check."
+   },
+   "sub": {
+    "main": "I'll take a rain check.",
+    "pron": "아일 테이커 레인 첵",
+    "mean": "다음에 할게"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.4,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No problem. Next week, then!"
+   },
+   "sub": {
+    "main": "No problem. Next week, then!",
+    "pron": "노 프라블럼. 넥스트 위크, 덴!",
+    "mean": "괜찮아. 그럼 다음 주에!"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.9,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “rain check” 무슨 뜻?",
+  "a": {
+   "text": "다음에 할게",
+   "pron": "이번엔 미루기"
+  },
+  "b": {
+   "text": "비 확인해 볼게",
+   "pron": "(직역) 비 체크할게"
+  }
+ },
+ "answerCard": {
+  "text": "I'll take a rain check.",
+  "pron": "아일 테이크 어 레인 첵"
+ },
+ "sign": "TEAM ROOM"
+}

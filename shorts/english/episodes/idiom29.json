@@ -1,0 +1,365 @@
+{
+ "id": "idiom29",
+ "theme": "cinema",
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“I'm broke” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.4,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Want to see a movie tonight?"
+   },
+   "sub": {
+    "main": "Want to see a movie tonight?",
+    "pron": "원트 투 씨 어 무비 투나잇?",
+    "mean": "오늘 밤에 영화 볼래?"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.7,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "I can't. I'm broke."
+   },
+   "sub": {
+    "main": "I can't. I'm broke.",
+    "pron": "아이 캔트. 아임 브로크"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "아임 브로크, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“I'm broke”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“I'm broke”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Broke? Are you hurt?"
+   },
+   "sub": {
+    "main": "Broke? Are you hurt?",
+    "pron": "브로크? 아 유 허트?",
+    "mean": "부서졌다고? 다쳤어?"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.5,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean I have no money!"
+   },
+   "sub": {
+    "main": "No, I mean I have no money!",
+    "pron": "노, 아이 민 아이 해브 노 머니!",
+    "mean": "아니, 돈이 없다고!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "I'm broke."
+   },
+   "sub": {
+    "main": "I'm broke.",
+    "mean": "돈이 하나도 없어"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "broke",
+    "line1": "브로크 = 빈털터리인",
+    "line2": "break(깨지다)의 과거형과 같은 모양"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "아임 브로크는 돈이 하나도 없다는 뜻이에요"
+   },
+   "sub": {
+    "main": "I'm broke는\n‘돈이 하나도 없어’예요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘나 부서졌어’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "몸이 부서졌다는 게 아니에요"
+   },
+   "sub": {
+    "main": "몸이 부서졌다는 게\n아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "지갑이 텅 = I'm broke"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "돈 없어를 편하게 말할 때 써요"
+   },
+   "sub": {
+    "main": "‘돈 없어’를\n편하게 말할 때 써요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "브로크는 오를 길게, 브로욱"
+   },
+   "sub": {
+    "main": "broke는\n‘오’를 길게, ‘브로욱’"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "I'm",
+     "broke."
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "I'm broke.",
+    "pron": "아임·브로욱"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'm broke."
+   },
+   "sub": {
+    "main": "I'm broke.",
+    "pron": "아임 브로욱"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'm broke."
+   },
+   "sub": {
+    "main": "I'm broke.",
+    "pron": "아임 브로욱"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'm broke."
+   },
+   "sub": {
+    "main": "I'm broke.",
+    "pron": "아임 브로욱"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I'm broke."
+   },
+   "sub": {
+    "main": "I'm broke.",
+    "pron": "아임 브로욱",
+    "mean": "나 돈이 하나도 없어"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.4,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Don't worry, it's on me!"
+   },
+   "sub": {
+    "main": "Don't worry, it's on me!",
+    "pron": "돈 워리, 잇츠 온 미!",
+    "mean": "걱정 마, 내가 쏠게!"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.9,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “I'm broke” 무슨 뜻?",
+  "a": {
+   "text": "돈이 하나도 없어",
+   "pron": "빈털터리"
+  },
+  "b": {
+   "text": "나 부서졌어",
+   "pron": "(직역) 나 망가졌어"
+  }
+ },
+ "answerCard": {
+  "text": "I'm broke.",
+  "pron": "아임 브로크"
+ }
+}

@@ -1,0 +1,366 @@
+{
+ "id": "idiom27",
+ "theme": "park",
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“hold your horses” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.4,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Let's go! Let's go! Hurry up!"
+   },
+   "sub": {
+    "main": "Let's go! Let's go! Hurry up!",
+    "pron": "렛츠 고! 렛츠 고! 허리 업!",
+    "mean": "가자! 가자! 빨리!"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.7,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Whoa, hold your horses!"
+   },
+   "sub": {
+    "main": "Whoa, hold your horses!",
+    "pron": "워, 홀드 유어 홀시즈!"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "홀드 유어 홀시즈, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“hold your horses”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“hold your horses”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Horses? I don't have any horses!"
+   },
+   "sub": {
+    "main": "Horses? I don't have any horses!",
+    "pron": "홀시즈? 아이 돈트 해브 애니 홀시즈!",
+    "mean": "말? 나 말 없는데!"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.5,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean slow down!"
+   },
+   "sub": {
+    "main": "No, I mean slow down!",
+    "pron": "노, 아이 민 슬로우 다운!",
+    "mean": "아니, 천천히 하라고!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "Hold your horses!"
+   },
+   "sub": {
+    "main": "Hold your horses!",
+    "mean": "진정해, 서두르지 마"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "hold your horses",
+    "line1": "홀드 유어 홀시즈 = 진정해",
+    "line2": "달리려는 말을 붙잡듯"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "홀드 유어 홀시즈는 진정해, 서두르지 마라는 뜻이에요"
+   },
+   "sub": {
+    "main": "hold your horses는\n‘진정해, 서두르지 마’예요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘말을 붙잡아’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "진짜 말을 잡으라는 게 아니에요"
+   },
+   "sub": {
+    "main": "진짜 말을\n잡으라는 게 아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "서두르는 친구에게 = Hold your horses!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "급한 친구를 말릴 때 써요"
+   },
+   "sub": {
+    "main": "급한 친구를\n말릴 때 써요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "홀시즈는 끝을 즈로"
+   },
+   "sub": {
+    "main": "horses는\n끝을 ‘즈’로"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "Hold",
+     "your",
+     "horses!"
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "Hold your horses!",
+    "pron": "홀드·유어·홀시즈"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Hold your horses!"
+   },
+   "sub": {
+    "main": "Hold your horses!",
+    "pron": "홀드 유어 홀시즈!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Hold your horses!"
+   },
+   "sub": {
+    "main": "Hold your horses!",
+    "pron": "홀드 유어 홀시즈!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Hold your horses!"
+   },
+   "sub": {
+    "main": "Hold your horses!",
+    "pron": "홀드 유어 홀시즈!"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Hold your horses!"
+   },
+   "sub": {
+    "main": "Hold your horses!",
+    "pron": "홀드 유어 홀시즈!",
+    "mean": "진정해, 서두르지 마!"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.4,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Okay, okay. Sorry!"
+   },
+   "sub": {
+    "main": "Okay, okay. Sorry!",
+    "pron": "오케이, 오케이. 쏘리!",
+    "mean": "알았어, 알았어. 미안!"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.9,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “hold your horses” 무슨 뜻?",
+  "a": {
+   "text": "진정해, 서두르지 마",
+   "pron": "잠깐 기다려"
+  },
+  "b": {
+   "text": "네 말들을 붙잡아",
+   "pron": "(직역) 너의 말을 잡아"
+  }
+ },
+ "answerCard": {
+  "text": "Hold your horses!",
+  "pron": "홀드 유어 홀시즈!"
+ }
+}

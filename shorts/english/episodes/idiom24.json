@@ -1,0 +1,366 @@
+{
+ "id": "idiom24",
+ "theme": "dmv",
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“hit the road” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.4,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "It's getting late."
+   },
+   "sub": {
+    "main": "It's getting late.",
+    "pron": "잇츠 게팅 레이트",
+    "mean": "시간이 늦었네"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.7,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Yeah, let's hit the road."
+   },
+   "sub": {
+    "main": "Yeah, let's hit the road.",
+    "pron": "예, 렛츠 힛 더 로드"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "렛츠 힛 더 로드, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“hit the road”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“hit the road”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Hit the road? Won't that hurt?"
+   },
+   "sub": {
+    "main": "Hit the road? Won't that hurt?",
+    "pron": "힛 더 로드? 원트 댓 허트?",
+    "mean": "도로를 때려? 손 아프잖아?"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.5,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean let's leave now!"
+   },
+   "sub": {
+    "main": "No, I mean let's leave now!",
+    "pron": "노, 아이 민 렛츠 리브 나우!",
+    "mean": "아니, 이제 출발하자고!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "Let's hit the road."
+   },
+   "sub": {
+    "main": "Let's hit the road.",
+    "mean": "이제 출발하자"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "hit the road",
+    "line1": "힛 더 로드 = 출발하다",
+    "line2": "여행·귀갓길에 나설 때"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "힛 더 로드는 출발하다, 떠나다라는 뜻이에요"
+   },
+   "sub": {
+    "main": "hit the road는\n‘출발하다, 떠나다’예요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘도로를 때려’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "도로를 때리자는 게 아니에요"
+   },
+   "sub": {
+    "main": "도로를 때리자는 게\n아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "출발할 때 = Let's hit the road"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "이제 가자를 멋있게 말할 때 써요"
+   },
+   "sub": {
+    "main": "‘이제 가자’를\n멋있게 말할 때 써요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "힛 더는 히더처럼 이어서"
+   },
+   "sub": {
+    "main": "hit the는\n‘히더’처럼 이어서"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "Let's",
+     "hit the",
+     "road."
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "Let's hit the road.",
+    "pron": "렛츠·히더·로드"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Let's hit the road."
+   },
+   "sub": {
+    "main": "Let's hit the road.",
+    "pron": "렛츠 히더 로드"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Let's hit the road."
+   },
+   "sub": {
+    "main": "Let's hit the road.",
+    "pron": "렛츠 히더 로드"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Let's hit the road."
+   },
+   "sub": {
+    "main": "Let's hit the road.",
+    "pron": "렛츠 히더 로드"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Let's hit the road."
+   },
+   "sub": {
+    "main": "Let's hit the road.",
+    "pron": "렛츠 히더 로드",
+    "mean": "이제 출발하자"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.4,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Okay, I'll drive!"
+   },
+   "sub": {
+    "main": "Okay, I'll drive!",
+    "pron": "오케이, 아일 드라이브!",
+    "mean": "좋아, 내가 운전할게!"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.9,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “hit the road” 무슨 뜻?",
+  "a": {
+   "text": "이제 출발하자",
+   "pron": "길을 나서다"
+  },
+  "b": {
+   "text": "길을 때리자",
+   "pron": "(직역) 도로를 치자"
+  }
+ },
+ "answerCard": {
+  "text": "Let's hit the road.",
+  "pron": "렛츠 힛 더 로드"
+ }
+}

@@ -1,0 +1,367 @@
+{
+ "id": "idiom17",
+ "theme": "office",
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“break the ice” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.4,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "This meeting is so awkward."
+   },
+   "sub": {
+    "main": "This meeting is so awkward.",
+    "pron": "디스 미팅 이즈 쏘 어크워드",
+    "mean": "회의 분위기 너무 어색해"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.7,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Let's break the ice with a game!"
+   },
+   "sub": {
+    "main": "Let's break the ice with a game!",
+    "pron": "렛츠 브레이크 디 아이스 위드 어 게임!"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "렛츠 브레이크 디 아이스, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“break the ice”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“break the ice”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Break the ice? There's no ice here!"
+   },
+   "sub": {
+    "main": "Break the ice? There's no ice here!",
+    "pron": "브레이크 디 아이스? 데어즈 노 아이스 히어!",
+    "mean": "얼음을 깨? 여기 얼음 없는데!"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.5,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean let's make it less awkward!"
+   },
+   "sub": {
+    "main": "No, I mean let's make it less awkward!",
+    "pron": "노, 아이 민 렛츠 메이크 잇 레스 어크워드!",
+    "mean": "아니, 분위기 좀 풀자고!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "Let's break the ice."
+   },
+   "sub": {
+    "main": "Let's break the ice.",
+    "mean": "어색함을 깨자"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "break the ice",
+    "line1": "브레이크 디 아이스 = 어색함을 깨다",
+    "line2": "처음 만난 자리에서 자주 써요"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "브레이크 디 아이스는 어색한 분위기를 깨다라는 뜻이에요"
+   },
+   "sub": {
+    "main": "break the ice는\n‘어색한 분위기를 깨다’예요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘얼음을 깨자’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "진짜 얼음을 깨자는 게 아니에요"
+   },
+   "sub": {
+    "main": "진짜 얼음을 깨자는 게\n아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "분위기 푸는 게임 = icebreaker"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "분위기 푸는 게임은 아이스브레이커"
+   },
+   "sub": {
+    "main": "분위기 푸는 게임은\n‘아이스브레이커’"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "모음 앞 더는 디로 읽어요, 디 아이스"
+   },
+   "sub": {
+    "main": "모음 앞 the는\n‘디’로, ‘디 아이스’"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "Let's",
+     "break",
+     "the ice."
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "Let's break the ice.",
+    "pron": "렛츠·브레이크·디아이스"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Let's break the ice."
+   },
+   "sub": {
+    "main": "Let's break the ice.",
+    "pron": "렛츠 브레이크 디 아이스"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Let's break the ice."
+   },
+   "sub": {
+    "main": "Let's break the ice.",
+    "pron": "렛츠 브레이크 디 아이스"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Let's break the ice."
+   },
+   "sub": {
+    "main": "Let's break the ice.",
+    "pron": "렛츠 브레이크 디 아이스"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Let's break the ice."
+   },
+   "sub": {
+    "main": "Let's break the ice.",
+    "pron": "렛츠 브레이크 디 아이스",
+    "mean": "어색함을 깨 보자"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.4,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Great idea! I'll go first."
+   },
+   "sub": {
+    "main": "Great idea! I'll go first.",
+    "pron": "그레잇 아이디어! 아일 고 퍼스트",
+    "mean": "좋아! 내가 먼저 할게"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.9,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “break the ice” 무슨 뜻?",
+  "a": {
+   "text": "어색함을 깨자",
+   "pron": "분위기 풀기"
+  },
+  "b": {
+   "text": "얼음을 깨자",
+   "pron": "(직역) 얼음을 부수자"
+  }
+ },
+ "answerCard": {
+  "text": "Let's break the ice.",
+  "pron": "렛츠 브레이크 디 아이스"
+ },
+ "sign": "MEETING ROOM"
+}

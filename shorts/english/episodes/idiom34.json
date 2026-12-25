@@ -1,0 +1,366 @@
+{
+ "id": "idiom34",
+ "theme": "library",
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“butterflies” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.3,
+   "hold": 0.2,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Are you ready for the exam?"
+   },
+   "sub": {
+    "main": "Are you ready for the exam?",
+    "pron": "아 유 레디 포 디 이그잼?",
+    "mean": "시험 준비 됐어?"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "I have butterflies in my stomach."
+   },
+   "sub": {
+    "main": "I have butterflies in my stomach.",
+    "pron": "아이 해브 버터플라이즈 인 마이 스터먹"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "아이 해브 버터플라이즈 인 마이 스터먹, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“butterflies”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“butterflies”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Butterflies? Did you eat them?!"
+   },
+   "sub": {
+    "main": "Butterflies? Did you eat them?!",
+    "pron": "버터플라이즈? 디쥬 잇 뎀?!",
+    "mean": "나비? 그걸 먹었어?!"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean I'm so nervous!"
+   },
+   "sub": {
+    "main": "No, I mean I'm so nervous!",
+    "pron": "노, 아이 민 아임 쏘 너버스!",
+    "mean": "아니, 너무 떨린다고!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "I have butterflies in my stomach."
+   },
+   "sub": {
+    "main": "I have butterflies in my stomach.",
+    "mean": "긴장돼서 떨려"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "butterflies",
+    "line1": "버터플라이즈 = 떨림, 긴장",
+    "line2": "배 속이 간질간질한 느낌"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "버터플라이즈 인 마이 스터먹은 긴장돼서 떨린다는 뜻이에요"
+   },
+   "sub": {
+    "main": "butterflies in my stomach은\n‘긴장돼서 떨려’예요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘배 속에 나비’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "진짜 나비를 먹은 게 아니에요"
+   },
+   "sub": {
+    "main": "진짜 나비를\n먹은 게 아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "시험·발표 전 = I have butterflies"
+   },
+   "pre": 0.2,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "긴장되거나 설렐 때 써요"
+   },
+   "sub": {
+    "main": "긴장되거나 설렐 때\n써요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "스터먹은 끝을 크 소리로"
+   },
+   "sub": {
+    "main": "stomach은\n끝을 ‘크’ 소리로, ‘스터먹’"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "I have",
+     "butterflies",
+     "in my stomach."
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "I have butterflies in my stomach.",
+    "pron": "아이해브·버터플라이즈·인마이스터먹"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I have butterflies in my stomach."
+   },
+   "sub": {
+    "main": "I have butterflies in my stomach.",
+    "pron": "아이 해브 버터플라이즈 인 마이 스터먹"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I have butterflies in my stomach."
+   },
+   "sub": {
+    "main": "I have butterflies in my stomach.",
+    "pron": "아이 해브 버터플라이즈 인 마이 스터먹"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.6,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I have butterflies in my stomach."
+   },
+   "sub": {
+    "main": "I have butterflies in my stomach.",
+    "pron": "아이 해브 버터플라이즈 인 마이 스터먹"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.2,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I have butterflies in my stomach."
+   },
+   "sub": {
+    "main": "I have butterflies in my stomach.",
+    "pron": "아이 해브 버터플라이즈 인 마이 스터먹",
+    "mean": "긴장돼서 떨려"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.2,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "You'll do great!"
+   },
+   "sub": {
+    "main": "You'll do great!",
+    "pron": "유일 두 그레잇!",
+    "mean": "넌 잘할 거야!"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.7,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “butterflies” 무슨 뜻?",
+  "a": {
+   "text": "긴장돼서 떨려",
+   "pron": "초조하거나 설렘"
+  },
+  "b": {
+   "text": "배 속에 나비가 있어",
+   "pron": "(직역) 위장에 나비들"
+  }
+ },
+ "answerCard": {
+  "text": "I have butterflies in my stomach.",
+  "pron": "아이 해브 버터플라이즈 인 마이 스터먹"
+ }
+}

@@ -1,0 +1,366 @@
+{
+ "id": "idiom18",
+ "theme": "home",
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“couch potato” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.4,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "What did you do this weekend?"
+   },
+   "sub": {
+    "main": "What did you do this weekend?",
+    "pron": "왓 디드 유 두 디스 위켄드?",
+    "mean": "주말에 뭐 했어?"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.7,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Nothing. I was a total couch potato."
+   },
+   "sub": {
+    "main": "Nothing. I was a total couch potato.",
+    "pron": "낫띵. 아이 워즈 어 토털 카우치 포테이토"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "아이 워즈 어 카우치 포테이토, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“couch potato”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“couch potato”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "A potato? But you're a penguin!"
+   },
+   "sub": {
+    "main": "A potato? But you're a penguin!",
+    "pron": "어 포테이토? 벗 유어 어 펭귄!",
+    "mean": "감자? 너 펭귄이잖아!"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.5,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean I just lay on the couch!"
+   },
+   "sub": {
+    "main": "No, I mean I just lay on the couch!",
+    "pron": "노, 아이 민 아이 저스트 레이 온 더 카우치!",
+    "mean": "아니, 소파에 누워만 있었다고!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "I was a couch potato."
+   },
+   "sub": {
+    "main": "I was a couch potato.",
+    "mean": "집에서 뒹굴기만 했어"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "couch potato",
+    "line1": "카우치 포테이토 = 소파에서 뒹구는 사람",
+    "line2": "TV만 보며 쉬는 사람"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "카우치 포테이토는 소파에서 뒹구는 사람이에요"
+   },
+   "sub": {
+    "main": "couch potato는\n소파에서 뒹구는 사람이에요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘소파 감자’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "진짜 감자가 된 게 아니에요"
+   },
+   "sub": {
+    "main": "진짜 감자가\n된 게 아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "집콕 주말 = couch potato"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "주말 내내 집에서 쉬었을 때 써요"
+   },
+   "sub": {
+    "main": "주말 내내 집에서\n쉬었을 때 써요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "워즈 어는 워저처럼 이어서"
+   },
+   "sub": {
+    "main": "was a는\n‘워저’처럼 이어서"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "I was a",
+     "couch",
+     "potato."
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "I was a couch potato.",
+    "pron": "아이워저·카우치·포테이토"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I was a couch potato."
+   },
+   "sub": {
+    "main": "I was a couch potato.",
+    "pron": "아이 워저 카우치 포테이토"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I was a couch potato."
+   },
+   "sub": {
+    "main": "I was a couch potato.",
+    "pron": "아이 워저 카우치 포테이토"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I was a couch potato."
+   },
+   "sub": {
+    "main": "I was a couch potato.",
+    "pron": "아이 워저 카우치 포테이토"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I was a couch potato."
+   },
+   "sub": {
+    "main": "I was a couch potato.",
+    "pron": "아이 워저 카우치 포테이토",
+    "mean": "집에서 뒹굴기만 했어"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.4,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Same here, honestly."
+   },
+   "sub": {
+    "main": "Same here, honestly.",
+    "pron": "쎄임 히어, 어니스틀리",
+    "mean": "사실 나도 그랬어"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.9,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “couch potato” 무슨 뜻?",
+  "a": {
+   "text": "집에서 뒹굴기만 했어",
+   "pron": "소파에 붙어 지냄"
+  },
+  "b": {
+   "text": "소파 위 감자였어",
+   "pron": "(직역) 나는 소파 감자"
+  }
+ },
+ "answerCard": {
+  "text": "I was a couch potato.",
+  "pron": "아이 워즈 어 카우치 포테이토"
+ }
+}

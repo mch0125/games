@@ -1,0 +1,366 @@
+{
+ "id": "idiom28",
+ "theme": "hallway",
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“beat around the bush” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.3,
+   "hold": 0.2,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "So… um… the thing is…"
+   },
+   "sub": {
+    "main": "So… um… the thing is…",
+    "pron": "쏘… 음… 더 띵 이즈…",
+    "mean": "그러니까… 음… 그게 말이야…"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Stop beating around the bush!"
+   },
+   "sub": {
+    "main": "Stop beating around the bush!",
+    "pron": "스탑 비팅 어라운드 더 부쉬!"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "스탑 비팅 어라운드 더 부쉬, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“beat around the bush”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“beat around the bush”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "A bush? I'm not hitting any bush!"
+   },
+   "sub": {
+    "main": "A bush? I'm not hitting any bush!",
+    "pron": "어 부쉬? 아임 낫 히팅 애니 부쉬!",
+    "mean": "덤불? 나 아무것도 안 때렸는데!"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean just say it!"
+   },
+   "sub": {
+    "main": "No, I mean just say it!",
+    "pron": "노, 아이 민 저스트 쎄이 잇!",
+    "mean": "아니, 그냥 말하라고!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "Stop beating around the bush!"
+   },
+   "sub": {
+    "main": "Stop beating around the bush!",
+    "mean": "돌려 말하지 마!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "beat around the bush",
+    "line1": "비트 어라운드 더 부쉬 = 돌려 말하다",
+    "line2": "핵심을 피해 빙빙 돌기"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "비트 어라운드 더 부쉬는 돌려 말하다라는 뜻이에요"
+   },
+   "sub": {
+    "main": "beat around the bush는\n‘돌려 말하다’예요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘덤불을 때려’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "덤불을 때린다는 게 아니에요"
+   },
+   "sub": {
+    "main": "덤불을 때린다는 게\n아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "본론만! = Don't beat around the bush"
+   },
+   "pre": 0.2,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "빙빙 돌려 말하는 친구에게 써요"
+   },
+   "sub": {
+    "main": "빙빙 돌려 말하는\n친구에게 써요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "비팅 어라운드는 비링어라운드처럼"
+   },
+   "sub": {
+    "main": "beating around은\n‘비링어라운드’처럼"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "Stop",
+     "beating around",
+     "the bush!"
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "Stop beating around the bush!",
+    "pron": "스탑·비링어라운드·더부쉬"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Stop beating around the bush!"
+   },
+   "sub": {
+    "main": "Stop beating around the bush!",
+    "pron": "스탑 비링어라운드 더 부쉬!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Stop beating around the bush!"
+   },
+   "sub": {
+    "main": "Stop beating around the bush!",
+    "pron": "스탑 비링어라운드 더 부쉬!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.6,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Stop beating around the bush!"
+   },
+   "sub": {
+    "main": "Stop beating around the bush!",
+    "pron": "스탑 비링어라운드 더 부쉬!"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.2,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Stop beating around the bush!"
+   },
+   "sub": {
+    "main": "Stop beating around the bush!",
+    "pron": "스탑 비링어라운드 더 부쉬!",
+    "mean": "돌려 말하지 마!"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.2,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Okay… I broke your phone."
+   },
+   "sub": {
+    "main": "Okay… I broke your phone.",
+    "pron": "오케이… 아이 브로크 유어 폰",
+    "mean": "알았어… 내가 네 폰 깨뜨렸어"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.7,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “beat around the bush” 무슨 뜻?",
+  "a": {
+   "text": "돌려 말하지 마!",
+   "pron": "본론부터 말해"
+  },
+  "b": {
+   "text": "덤불 주위를 때리지 마",
+   "pron": "(직역) 수풀 주변을 쳐"
+  }
+ },
+ "answerCard": {
+  "text": "Stop beating around the bush!",
+  "pron": "스탑 비팅 어라운드 더 부쉬!"
+ }
+}

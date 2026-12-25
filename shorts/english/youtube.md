@@ -356,3 +356,483 @@ B: Ha, once in a blue moon. (아주 가끔)
 
 **해시태그**
 #shorts #영어회화 #미드영어 #영어표현 #관용표현 #영어공부 #생활영어 #영어쇼츠
+
+---
+
+## idiom16: My bad!
+
+**제목**
+"My bad" 나 나빠?? 미드에서 제일 많이 듣는 사과 #shorts
+
+**설명**
+미드에서 "Oops, my bad!"라는 말을 들으면 무슨 뜻일까요?
+"나 나빠"가 아니에요! 😆
+
+📌 My bad! (마이 배드!)
+= 내 실수야, 미안!
+마이 배드 = 내 실수야 (친구끼리 가볍게 쓰는 사과)
+
+💬 이렇게 써요
+A: Ouch! You stepped on my foot! (아야! 내 발 밟았어!)
+B: Oops, my bad! (내 실수야, 미안!)
+
+따라 했다면 댓글에 '완료'! 🙌
+
+**해시태그**
+#shorts #영어회화 #미드영어 #영어표현 #관용표현 #영어공부 #사과표현 #영어쇼츠
+
+---
+
+## idiom17: Let's break the ice.
+
+**제목**
+"Break the ice" 얼음을 깨자고?! 진짜 뜻은 #shorts
+
+**설명**
+미드에서 "Let's break the ice with a game!"라는 말을 들으면 무슨 뜻일까요?
+"얼음을 깨자"가 아니에요! 😆
+
+📌 Let's break the ice. (렛츠 브레이크 디 아이스)
+= 어색함을 깨자
+브레이크 디 아이스 = 어색함을 깨다 (처음 만난 자리에서 자주 써요)
+
+💬 이렇게 써요
+A: This meeting is so awkward. (회의 분위기 너무 어색해)
+B: Let's break the ice with a game! (어색함을 깨 보자)
+
+따라 했다면 댓글에 '완료'! 🙌
+
+**해시태그**
+#shorts #영어회화 #미드영어 #영어표현 #관용표현 #영어공부 #직장영어 #영어쇼츠
+
+---
+
+## idiom18: I was a couch potato.
+
+**제목**
+"Couch potato" 소파 위 감자?? 주말에 딱 쓰는 표현 #shorts
+
+**설명**
+미드에서 "Nothing. I was a total couch potato."라는 말을 들으면 무슨 뜻일까요?
+"소파 위 감자였어"가 아니에요! 😆
+
+📌 I was a couch potato. (아이 워저 카우치 포테이토)
+= 집에서 뒹굴기만 했어
+카우치 포테이토 = 소파에서 뒹구는 사람 (TV만 보며 쉬는 사람)
+
+💬 이렇게 써요
+A: What did you do this weekend? (주말에 뭐 했어?)
+B: Nothing. I was a total couch potato. (집에서 뒹굴기만 했어)
+
+따라 했다면 댓글에 '완료'! 🙌
+
+**해시태그**
+#shorts #영어회화 #미드영어 #영어표현 #관용표현 #영어공부 #생활영어 #영어쇼츠
+
+---
+
+## idiom19: Let's play it by ear.
+
+**제목**
+"Play it by ear" 귀로 연주하자?? 미드 약속 표현 #shorts
+
+**설명**
+미드에서 "Let's just play it by ear."라는 말을 들으면 무슨 뜻일까요?
+"귀로 연주하자"가 아니에요! 😆
+
+📌 Let's play it by ear. (렛츠 플레이잇 바이 이어)
+= 그때 봐서 정하자
+플레이 잇 바이 이어 = 그때그때 정하다 (악보 없이 듣고 연주하는 데서 유래)
+
+💬 이렇게 써요
+A: What's the plan for tomorrow? (내일 계획이 뭐야?)
+B: Let's just play it by ear. (그때 봐서 정하자)
+
+따라 했다면 댓글에 '완료'! 🙌
+
+**해시태그**
+#shorts #영어회화 #미드영어 #영어표현 #관용표현 #영어공부 #생활영어 #영어쇼츠
+
+---
+
+## idiom20: You're pulling my leg!
+
+**제목**
+"Pulling my leg" 다리를 당긴다고?! 진짜 뜻은 #shorts
+
+**설명**
+미드에서 "No way, you're pulling my leg!"라는 말을 들으면 무슨 뜻일까요?
+"내 다리를 당기고 있어"가 아니에요! 😆
+
+📌 You're pulling my leg! (유어 풀링 마이 레그!)
+= 농담하지 마!
+풀 마이 레그 = 놀리다, 농담하다 (거짓말로 장난칠 때)
+
+💬 이렇게 써요
+A: I just met a famous actor here! (나 방금 여기서 유명 배우 만났어!)
+B: No way, you're pulling my leg! (농담하지 마!)
+
+따라 했다면 댓글에 '완료'! 🙌
+
+**해시태그**
+#shorts #영어회화 #미드영어 #영어표현 #관용표현 #영어공부 #영어슬랭 #영어쇼츠
+
+---
+
+## idiom21: Sleep on it.
+
+**제목**
+"Sleep on it" 그 위에서 자라고?? 진짜 뜻은 #shorts
+
+**설명**
+미드에서 "Why don't you sleep on it?"라는 말을 들으면 무슨 뜻일까요?
+"그 위에서 자"가 아니에요! 😆
+
+📌 Sleep on it. (슬립 오닛)
+= 하룻밤 생각해 봐
+슬립 온 잇 = 하룻밤 생각해 보다 (중요한 결정 전에)
+
+💬 이렇게 써요
+A: Should I take this job offer? (이 일자리 제안 받을까?)
+B: Why don't you sleep on it? (하룻밤 생각해 봐)
+
+따라 했다면 댓글에 '완료'! 🙌
+
+**해시태그**
+#shorts #영어회화 #미드영어 #영어표현 #관용표현 #영어공부 #생활영어 #영어쇼츠
+
+---
+
+## idiom22: Let's get the ball rolling!
+
+**제목**
+"Get the ball rolling" 공을 굴리자?! 진짜 뜻은 #shorts
+
+**설명**
+미드에서 "Right now. Let's get the ball rolling!"라는 말을 들으면 무슨 뜻일까요?
+"공을 굴리자!"가 아니에요! 😆
+
+📌 Let's get the ball rolling! (렛츠 게더 볼 롤링!)
+= 자, 시작하자!
+겟 더 볼 롤링 = 시작하다 (멈춰 있던 일을 움직이게)
+
+💬 이렇게 써요
+A: When should we start the workout? (운동 언제 시작할까?)
+B: Right now. Let's get the ball rolling! (자, 시작하자!)
+
+따라 했다면 댓글에 '완료'! 🙌
+
+**해시태그**
+#shorts #영어회화 #미드영어 #영어표현 #관용표현 #영어공부 #직장영어 #영어쇼츠
+
+---
+
+## idiom23: It's a no-brainer!
+
+**제목**
+"No-brainer" 뇌가 없다고?? 알고 보면 칭찬 #shorts
+
+**설명**
+미드에서 "Yes! It's a no-brainer!"라는 말을 들으면 무슨 뜻일까요?
+"뇌가 없어요"가 아니에요! 😆
+
+📌 It's a no-brainer! (잇써 노 브레이너!)
+= 고민할 필요도 없어요
+노 브레이너 = 고민할 필요 없는 것 (생각할 것도 없이 당연한 선택)
+
+💬 이렇게 써요
+A: Is this two-for-one deal real? (이거 1+1 진짜예요?)
+B: Yes! It's a no-brainer! (고민할 필요도 없어요!)
+
+따라 했다면 댓글에 '완료'! 🙌
+
+**해시태그**
+#shorts #영어회화 #미드영어 #영어표현 #관용표현 #영어공부 #생활영어 #영어쇼츠
+
+---
+
+## idiom24: Let's hit the road.
+
+**제목**
+"Hit the road" 도로를 때려?! 진짜 뜻은 #shorts
+
+**설명**
+미드에서 "Yeah, let's hit the road."라는 말을 들으면 무슨 뜻일까요?
+"길을 때리자"가 아니에요! 😆
+
+📌 Let's hit the road. (렛츠 히더 로드)
+= 이제 출발하자
+힛 더 로드 = 출발하다 (여행·귀갓길에 나설 때)
+
+💬 이렇게 써요
+A: It's getting late. (시간이 늦었네)
+B: Yeah, let's hit the road. (이제 출발하자)
+
+따라 했다면 댓글에 '완료'! 🙌
+
+**해시태그**
+#shorts #영어회화 #미드영어 #영어표현 #관용표현 #영어공부 #여행영어 #영어쇼츠
+
+---
+
+## idiom25: Don't cut corners.
+
+**제목**
+"Cut corners" 모서리를 자르라고?? 진짜 뜻은 #shorts
+
+**설명**
+미드에서 "No, don't cut corners."라는 말을 들으면 무슨 뜻일까요?
+"모서리를 자르지 마"가 아니에요! 😆
+
+📌 Don't cut corners. (돈 컷 코너스)
+= 대충 하지 마
+컷 코너스 = 대충 하다 (시간·돈 아끼려고 생략하기)
+
+💬 이렇게 써요
+A: Let's just skip some steps. (몇 단계는 그냥 건너뛰자)
+B: No, don't cut corners. (대충 하지 마)
+
+따라 했다면 댓글에 '완료'! 🙌
+
+**해시태그**
+#shorts #영어회화 #미드영어 #영어표현 #관용표현 #영어공부 #직장영어 #영어쇼츠
+
+---
+
+## idiom26: I'm on cloud nine!
+
+**제목**
+"Cloud nine" 9번 구름 위?? 행복할 때 쓰는 표현 #shorts
+
+**설명**
+미드에서 "I am! I'm on cloud nine!"라는 말을 들으면 무슨 뜻일까요?
+"9번 구름 위에 있어"가 아니에요! 😆
+
+📌 I'm on cloud nine! (아이몬 클라우드 나인!)
+= 너무 행복해!
+클라우드 나인 = 최고로 행복한 상태 (구름 위를 걷는 기분)
+
+💬 이렇게 써요
+A: You look so happy today! (너 오늘 엄청 행복해 보여!)
+B: I am! I'm on cloud nine! (너무 행복해!)
+
+따라 했다면 댓글에 '완료'! 🙌
+
+**해시태그**
+#shorts #영어회화 #미드영어 #영어표현 #관용표현 #영어공부 #생활영어 #영어쇼츠
+
+---
+
+## idiom27: Hold your horses!
+
+**제목**
+"Hold your horses" 말을 붙잡아?! 진짜 뜻은 #shorts
+
+**설명**
+미드에서 "Whoa, hold your horses!"라는 말을 들으면 무슨 뜻일까요?
+"네 말들을 붙잡아"가 아니에요! 😆
+
+📌 Hold your horses! (홀드 유어 홀시즈!)
+= 진정해, 서두르지 마
+홀드 유어 홀시즈 = 진정해 (달리려는 말을 붙잡듯)
+
+💬 이렇게 써요
+A: Let's go! Let's go! Hurry up! (가자! 가자! 빨리!)
+B: Whoa, hold your horses! (진정해, 서두르지 마!)
+
+따라 했다면 댓글에 '완료'! 🙌
+
+**해시태그**
+#shorts #영어회화 #미드영어 #영어표현 #관용표현 #영어공부 #생활영어 #영어쇼츠
+
+---
+
+## idiom28: Stop beating around the bush!
+
+**제목**
+"Beat around the bush" 덤불을 때려?? 진짜 뜻은 #shorts
+
+**설명**
+미드에서 "Stop beating around the bush!"라는 말을 들으면 무슨 뜻일까요?
+"덤불 주위를 때리지 마"가 아니에요! 😆
+
+📌 Stop beating around the bush! (스탑 비링어라운드 더 부쉬!)
+= 돌려 말하지 마!
+비트 어라운드 더 부쉬 = 돌려 말하다 (핵심을 피해 빙빙 돌기)
+
+💬 이렇게 써요
+A: So… um… the thing is… (그러니까… 음… 그게 말이야…)
+B: Stop beating around the bush! (돌려 말하지 마!)
+
+따라 했다면 댓글에 '완료'! 🙌
+
+**해시태그**
+#shorts #영어회화 #미드영어 #영어표현 #관용표현 #영어공부 #생활영어 #영어쇼츠
+
+---
+
+## idiom29: I'm broke.
+
+**제목**
+"I'm broke" 나 부서졌어?? 진짜 뜻은 #shorts
+
+**설명**
+미드에서 "I can't. I'm broke."라는 말을 들으면 무슨 뜻일까요?
+"나 부서졌어"가 아니에요! 😆
+
+📌 I'm broke. (아임 브로욱)
+= 돈이 하나도 없어
+브로크 = 빈털터리인 (break(깨지다)의 과거형과 같은 모양)
+
+💬 이렇게 써요
+A: Want to see a movie tonight? (오늘 밤에 영화 볼래?)
+B: I can't. I'm broke. (나 돈이 하나도 없어)
+
+따라 했다면 댓글에 '완료'! 🙌
+
+**해시태그**
+#shorts #영어회화 #미드영어 #영어표현 #관용표현 #영어공부 #영어슬랭 #영어쇼츠
+
+---
+
+## idiom30: When pigs fly!
+
+**제목**
+"When pigs fly" 돼지가 날 때?! 진짜 뜻은 #shorts
+
+**설명**
+미드에서 "Ha, when pigs fly!"라는 말을 들으면 무슨 뜻일까요?
+"돼지가 날 때 할게"가 아니에요! 😆
+
+📌 When pigs fly! (웬 픽스 플라이!)
+= 절대 그럴 일 없어
+웬 픽스 플라이 = 절대 안 돼 (돼지가 날 리 없으니까)
+
+💬 이렇게 써요
+A: Will you go running every morning? (매일 아침 달리기 할 거야?)
+B: Ha, when pigs fly! (절대 그럴 일 없어!)
+
+따라 했다면 댓글에 '완료'! 🙌
+
+**해시태그**
+#shorts #영어회화 #미드영어 #영어표현 #관용표현 #영어공부 #생활영어 #영어쇼츠
+
+---
+
+## idiom31: Get out of here!
+
+**제목**
+"Get out of here" 나가라고?? 알고 보면 감탄사 #shorts
+
+**설명**
+미드에서 "What? Get out of here!"라는 말을 들으면 무슨 뜻일까요?
+"여기서 나가!"가 아니에요! 😆
+
+📌 Get out of here! (게라우러 히어!)
+= 말도 안 돼, 진짜?
+겟 아웃 오브 히어 = 말도 안 돼! (놀랄 때 쓰는 감탄)
+
+💬 이렇게 써요
+A: I won the lottery! (나 복권 당첨됐어!)
+B: What? Get out of here! (말도 안 돼, 진짜?)
+
+따라 했다면 댓글에 '완료'! 🙌
+
+**해시태그**
+#shorts #영어회화 #미드영어 #영어표현 #관용표현 #영어공부 #영어슬랭 #영어쇼츠
+
+---
+
+## idiom32: I'll take a rain check.
+
+**제목**
+"Rain check" 비 확인할게?? 센스 있는 거절 #shorts
+
+**설명**
+미드에서 "Sorry, I'll take a rain check."라는 말을 들으면 무슨 뜻일까요?
+"비 확인해 볼게"가 아니에요! 😆
+
+📌 I'll take a rain check. (아일 테이커 레인 첵)
+= 다음에 할게
+레인 첵 = 다음 기회 (비로 취소된 경기의 다음 입장권)
+
+💬 이렇게 써요
+A: Want to have dinner tonight? (오늘 저녁 같이 먹을래?)
+B: Sorry, I'll take a rain check. (다음에 할게)
+
+따라 했다면 댓글에 '완료'! 🙌
+
+**해시태그**
+#shorts #영어회화 #미드영어 #영어표현 #관용표현 #영어공부 #생활영어 #영어쇼츠
+
+---
+
+## idiom33: I heard it through the grapevine.
+
+**제목**
+"Through the grapevine" 포도가 알려 줬다?? 진짜 뜻은 #shorts
+
+**설명**
+미드에서 "I heard it through the grapevine."라는 말을 들으면 무슨 뜻일까요?
+"포도 덩굴로 들었어"가 아니에요! 😆
+
+📌 I heard it through the grapevine. (아이 허딧 쓰루더 그레이프바인)
+= 소문으로 들었어
+그레이프바인 = 소문, 입소문 (포도 덩굴처럼 퍼지는 소식)
+
+💬 이렇게 써요
+A: How did you know about my new job? (내 새 직장 얘기 어떻게 알았어?)
+B: I heard it through the grapevine. (소문으로 들었어)
+
+따라 했다면 댓글에 '완료'! 🙌
+
+**해시태그**
+#shorts #영어회화 #미드영어 #영어표현 #관용표현 #영어공부 #생활영어 #영어쇼츠
+
+---
+
+## idiom34: I have butterflies in my stomach.
+
+**제목**
+"Butterflies in my stomach" 배 속에 나비?! 진짜 뜻은 #shorts
+
+**설명**
+미드에서 "I have butterflies in my stomach."라는 말을 들으면 무슨 뜻일까요?
+"배 속에 나비가 있어"가 아니에요! 😆
+
+📌 I have butterflies in my stomach. (아이 해브 버터플라이즈 인 마이 스터먹)
+= 긴장돼서 떨려
+버터플라이즈 = 떨림, 긴장 (배 속이 간질간질한 느낌)
+
+💬 이렇게 써요
+A: Are you ready for the exam? (시험 준비 됐어?)
+B: I have butterflies in my stomach. (긴장돼서 떨려)
+
+따라 했다면 댓글에 '완료'! 🙌
+
+**해시태그**
+#shorts #영어회화 #미드영어 #영어표현 #관용표현 #영어공부 #생활영어 #영어쇼츠
+
+---
+
+## idiom35: My hands are tied.
+
+**제목**
+"My hands are tied" 손이 묶였다고?? 진짜 뜻은 #shorts
+
+**설명**
+미드에서 "Sorry, my hands are tied."라는 말을 들으면 무슨 뜻일까요?
+"손이 묶여 있어요"가 아니에요! 😆
+
+📌 My hands are tied. (마이 핸저 타이드)
+= 저도 어쩔 수 없어요
+마이 핸즈 아 타이드 = 어쩔 수 없어 (규칙·상황 때문에 못 도와줄 때)
+
+💬 이렇게 써요
+A: Can I check in early? (일찍 체크인할 수 있나요?)
+B: Sorry, my hands are tied. (저도 어쩔 수 없어요)
+
+따라 했다면 댓글에 '완료'! 🙌
+
+**해시태그**
+#shorts #영어회화 #미드영어 #영어표현 #관용표현 #영어공부 #여행영어 #영어쇼츠

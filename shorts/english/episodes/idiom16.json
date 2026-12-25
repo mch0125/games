@@ -1,0 +1,365 @@
+{
+ "id": "idiom16",
+ "theme": "hallway",
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“My bad” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.4,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Ouch! You stepped on my foot!"
+   },
+   "sub": {
+    "main": "Ouch! You stepped on my foot!",
+    "pron": "아우치! 유 스텝트 온 마이 풋!",
+    "mean": "아야! 내 발 밟았어!"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.7,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Oops, my bad!"
+   },
+   "sub": {
+    "main": "Oops, my bad!",
+    "pron": "웁스, 마이 배드!"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "마이 배드, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“My bad”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“My bad”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Bad? You're not a bad guy!"
+   },
+   "sub": {
+    "main": "Bad? You're not a bad guy!",
+    "pron": "배드? 유어 낫 어 배드 가이!",
+    "mean": "나쁘다고? 너 나쁜 애 아니야!"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.5,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean it's my fault. Sorry!"
+   },
+   "sub": {
+    "main": "No, I mean it's my fault. Sorry!",
+    "pron": "노, 아이 민 잇츠 마이 폴트. 쏘리!",
+    "mean": "아니, 내 잘못이라고. 미안!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "My bad!"
+   },
+   "sub": {
+    "main": "My bad!",
+    "mean": "내 실수야, 미안!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "my bad",
+    "line1": "마이 배드 = 내 실수야",
+    "line2": "친구끼리 가볍게 쓰는 사과"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "마이 배드는 내 실수야, 미안이라는 뜻이에요"
+   },
+   "sub": {
+    "main": "my bad는\n‘내 실수야, 미안’이라는 뜻이에요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘나 나빠’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "나는 나쁜 사람이란 게 아니에요"
+   },
+   "sub": {
+    "main": "‘나는 나쁜 사람’이란 게\n아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "가벼운 실수엔 = My bad!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "큰일 아닌 실수에 가볍게 사과할 때 써요"
+   },
+   "sub": {
+    "main": "큰일 아닌 실수에\n가볍게 사과할 때 써요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "마이 배드는 배드를 짧게 끊어서"
+   },
+   "sub": {
+    "main": "my bad는\n‘배드’를 짧게 끊어서"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "My",
+     "bad!"
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "My bad!",
+    "pron": "마이·배드"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "My bad!"
+   },
+   "sub": {
+    "main": "My bad!",
+    "pron": "마이 배드!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "My bad!"
+   },
+   "sub": {
+    "main": "My bad!",
+    "pron": "마이 배드!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "My bad!"
+   },
+   "sub": {
+    "main": "My bad!",
+    "pron": "마이 배드!"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "My bad!"
+   },
+   "sub": {
+    "main": "My bad!",
+    "pron": "마이 배드!",
+    "mean": "내 실수야, 미안!"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.4,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No worries!"
+   },
+   "sub": {
+    "main": "No worries!",
+    "pron": "노 워리즈!",
+    "mean": "괜찮아!"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.9,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “My bad” 무슨 뜻?",
+  "a": {
+   "text": "내 실수야, 미안!",
+   "pron": "가볍게 사과"
+  },
+  "b": {
+   "text": "나 나빠",
+   "pron": "(직역) 나의 나쁨"
+  }
+ },
+ "answerCard": {
+  "text": "My bad!",
+  "pron": "마이 배드!"
+ }
+}

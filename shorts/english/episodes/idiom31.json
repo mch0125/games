@@ -1,0 +1,366 @@
+{
+ "id": "idiom31",
+ "theme": "home",
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“Get out of here” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.4,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "I won the lottery!"
+   },
+   "sub": {
+    "main": "I won the lottery!",
+    "pron": "아이 원 더 로터리!",
+    "mean": "나 복권 당첨됐어!"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.7,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "What? Get out of here!"
+   },
+   "sub": {
+    "main": "What? Get out of here!",
+    "pron": "왓? 겟 아웃 오브 히어!"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "겟 아웃 오브 히어, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“Get out of here”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“Get out of here”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Why? Did I do something wrong?"
+   },
+   "sub": {
+    "main": "Why? Did I do something wrong?",
+    "pron": "와이? 디드 아이 두 썸띵 롱?",
+    "mean": "왜? 내가 뭐 잘못했어?"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.5,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean no way! Really?"
+   },
+   "sub": {
+    "main": "No, I mean no way! Really?",
+    "pron": "노, 아이 민 노 웨이! 리얼리?",
+    "mean": "아니, 말도 안 돼! 진짜?"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "Get out of here!"
+   },
+   "sub": {
+    "main": "Get out of here!",
+    "mean": "말도 안 돼, 진짜?"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "Get out of here!",
+    "line1": "겟 아웃 오브 히어 = 말도 안 돼!",
+    "line2": "놀랄 때 쓰는 감탄"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "겟 아웃 오브 히어는 놀랄 때 말도 안 돼라는 뜻이에요"
+   },
+   "sub": {
+    "main": "Get out of here는\n놀랄 때 ‘말도 안 돼!’예요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘여기서 나가!’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "진짜 나가라는 게 아니에요"
+   },
+   "sub": {
+    "main": "진짜 나가라는 게\n아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "깜짝 놀랄 때 = Get out of here!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "웃으며 놀란 말투로 써야 해요"
+   },
+   "sub": {
+    "main": "웃으며 놀란 말투로\n써야 해요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "겟 아웃 오브는 게라우러처럼 이어서"
+   },
+   "sub": {
+    "main": "get out of는\n‘게라우러’처럼 이어서"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "Get out",
+     "of",
+     "here!"
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "Get out of here!",
+    "pron": "게라웃·오브·히어"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Get out of here!"
+   },
+   "sub": {
+    "main": "Get out of here!",
+    "pron": "게라우러 히어!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Get out of here!"
+   },
+   "sub": {
+    "main": "Get out of here!",
+    "pron": "게라우러 히어!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Get out of here!"
+   },
+   "sub": {
+    "main": "Get out of here!",
+    "pron": "게라우러 히어!"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Get out of here!"
+   },
+   "sub": {
+    "main": "Get out of here!",
+    "pron": "게라우러 히어!",
+    "mean": "말도 안 돼, 진짜?"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.4,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Yes! Dinner's on me!"
+   },
+   "sub": {
+    "main": "Yes! Dinner's on me!",
+    "pron": "예스! 디너즈 온 미!",
+    "mean": "응! 저녁은 내가 쏠게!"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.9,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “Get out of here” 무슨 뜻?",
+  "a": {
+   "text": "말도 안 돼, 진짜?",
+   "pron": "놀라움 표현"
+  },
+  "b": {
+   "text": "여기서 나가!",
+   "pron": "(직역) 여기서 꺼져"
+  }
+ },
+ "answerCard": {
+  "text": "Get out of here!",
+  "pron": "겟 아웃 오브 히어!"
+ }
+}

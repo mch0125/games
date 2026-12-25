@@ -1,0 +1,380 @@
+{
+ "id": "idiom23",
+ "theme": "market",
+ "menu": [
+  [
+   "MILK",
+   "$4"
+  ],
+  [
+   "BREAD",
+   "$3"
+  ],
+  [
+   "EGGS",
+   "$5"
+  ]
+ ],
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“no-brainer” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.4,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Is this two-for-one deal real?"
+   },
+   "sub": {
+    "main": "Is this two-for-one deal real?",
+    "pron": "이즈 디스 투 포 원 딜 리얼?",
+    "mean": "이거 1+1 진짜예요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.7,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Yes! It's a no-brainer!"
+   },
+   "sub": {
+    "main": "Yes! It's a no-brainer!",
+    "pron": "예스! 잇츠 어 노 브레이너!"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "잇츠 어 노 브레이너, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“no-brainer”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“no-brainer”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "No brain? That's rude!"
+   },
+   "sub": {
+    "main": "No brain? That's rude!",
+    "pron": "노 브레인? 댓츠 루드!",
+    "mean": "뇌가 없다고요? 무례하네요!"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.5,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean it's an easy choice!"
+   },
+   "sub": {
+    "main": "No, I mean it's an easy choice!",
+    "pron": "노, 아이 민 잇츠 언 이지 초이스!",
+    "mean": "아니요, 쉬운 선택이란 거예요!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "It's a no-brainer!"
+   },
+   "sub": {
+    "main": "It's a no-brainer!",
+    "mean": "고민할 필요도 없어요"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "no-brainer",
+    "line1": "노 브레이너 = 고민할 필요 없는 것",
+    "line2": "생각할 것도 없이 당연한 선택"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "노 브레이너는 고민할 필요도 없는 일이에요"
+   },
+   "sub": {
+    "main": "no-brainer는\n‘고민할 필요도 없는 일’이에요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘뇌가 없어’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "머리 나쁘다는 욕이 아니에요"
+   },
+   "sub": {
+    "main": "머리 나쁘다는\n욕이 아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "당연한 선택 = It's a no-brainer"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "답이 뻔한 선택에 써요"
+   },
+   "sub": {
+    "main": "답이 뻔한 선택에\n써요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "잇츠 어는 잇써처럼 이어서"
+   },
+   "sub": {
+    "main": "It's a는\n‘잇써’처럼 이어서"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "It's a",
+     "no-",
+     "brainer!"
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "It's a no-brainer!",
+    "pron": "잇써·노·브레이너"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "It's a no-brainer!"
+   },
+   "sub": {
+    "main": "It's a no-brainer!",
+    "pron": "잇써 노 브레이너!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "It's a no-brainer!"
+   },
+   "sub": {
+    "main": "It's a no-brainer!",
+    "pron": "잇써 노 브레이너!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "It's a no-brainer!"
+   },
+   "sub": {
+    "main": "It's a no-brainer!",
+    "pron": "잇써 노 브레이너!"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "It's a no-brainer!"
+   },
+   "sub": {
+    "main": "It's a no-brainer!",
+    "pron": "잇써 노 브레이너!",
+    "mean": "고민할 필요도 없어요!"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.4,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "Exactly! Enjoy!"
+   },
+   "sub": {
+    "main": "Exactly! Enjoy!",
+    "pron": "이그잭틀리! 인조이!",
+    "mean": "그렇죠! 맛있게 드세요!"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.9,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “no-brainer” 무슨 뜻?",
+  "a": {
+   "text": "고민할 필요도 없어요",
+   "pron": "너무 쉬운 선택"
+  },
+  "b": {
+   "text": "뇌가 없어요",
+   "pron": "(직역) 뇌 없는 것"
+  }
+ },
+ "answerCard": {
+  "text": "It's a no-brainer!",
+  "pron": "잇츠 어 노 브레이너!"
+ }
+}

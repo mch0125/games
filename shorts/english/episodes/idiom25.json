@@ -1,0 +1,366 @@
+{
+ "id": "idiom25",
+ "theme": "library",
+ "header": [
+  "미드에 자주 나오는 표현",
+  "“cut corners” 무슨 뜻?"
+ ],
+ "beats": [
+  {
+   "scene": "wide",
+   "pre": 0.4,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Let's just skip some steps."
+   },
+   "sub": {
+    "main": "Let's just skip some steps.",
+    "pron": "렛츠 저스트 스킵 썸 스텝스",
+    "mean": "몇 단계는 그냥 건너뛰자"
+   }
+  },
+  {
+   "scene": "wide",
+   "pre": 0.1,
+   "hold": 0.7,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, don't cut corners."
+   },
+   "sub": {
+    "main": "No, don't cut corners.",
+    "pron": "노, 돈 컷 코너스"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "돈 컷 코너스, 무슨 뜻일까요?"
+   },
+   "sub": {
+    "main": "“cut corners”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "wide",
+   "quiz": true,
+   "countdown": 4,
+   "sub": {
+    "main": "“cut corners”\n무슨 뜻일까요?"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Corners? Of the paper?"
+   },
+   "sub": {
+    "main": "Corners? Of the paper?",
+    "pron": "코너스? 오브 더 페이퍼?",
+    "mean": "모서리? 종이 모서리?"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "frown"
+   },
+   "pre": 0.5,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "No, I mean don't do a sloppy job!"
+   },
+   "sub": {
+    "main": "No, I mean don't do a sloppy job!",
+    "pron": "노, 아이 민 돈 두 어 슬로피 잡!",
+    "mean": "아니, 대충 하지 말라고!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.2,
+   "hold": 0.4,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "정답은 A!"
+   },
+   "sub": {
+    "main": "정답은 A!"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "answer"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "owl",
+    "lang": "en",
+    "text": "Don't cut corners."
+   },
+   "sub": {
+    "main": "Don't cut corners.",
+    "mean": "대충 하지 마"
+   }
+  },
+  {
+   "scene": "owl",
+   "card": {
+    "type": "word",
+    "big": "cut corners",
+    "line1": "컷 코너스 = 대충 하다",
+    "line2": "시간·돈 아끼려고 생략하기"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "컷 코너스는 대충 하다라는 뜻이에요"
+   },
+   "sub": {
+    "main": "cut corners는\n‘대충 하다’라는 뜻이에요"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "badge": {
+    "ok": false,
+    "text": "직역 ‘모서리를 잘라’ → 오해!"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "종이를 자르라는 게 아니에요"
+   },
+   "sub": {
+    "main": "종이를 자르라는 게\n아니에요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "badge": {
+    "ok": true,
+    "text": "제대로 하자 = Don't cut corners"
+   },
+   "pre": 0.2,
+   "hold": 0.5,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "꼼꼼히 하자고 말할 때 써요"
+   },
+   "sub": {
+    "main": "‘꼼꼼히 하자’고\n말할 때 써요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.3,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "컷 코너스는 티를 살짝 삼켜요"
+   },
+   "sub": {
+    "main": "cut corners는\nt를 살짝 삼켜요"
+   }
+  },
+  {
+   "scene": "penguin",
+   "mood": {
+    "penguin": "normal"
+   },
+   "pre": 0.1,
+   "hold": 0.5,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "chunks": [
+     "Don't",
+     "cut",
+     "corners."
+    ],
+    "slow": true
+   },
+   "sub": {
+    "main": "Don't cut corners.",
+    "pron": "돈·컷·코너스"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.2,
+   "hold": 0.2,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 해 보세요!"
+   },
+   "sub": {
+    "main": "따라 해 보세요!"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.1,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Don't cut corners."
+   },
+   "sub": {
+    "main": "Don't cut corners.",
+    "pron": "돈 컷 코너스"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 1.0,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Don't cut corners."
+   },
+   "sub": {
+    "main": "Don't cut corners.",
+    "pron": "돈 컷 코너스"
+   }
+  },
+  {
+   "scene": "cat",
+   "mood": {
+    "cat": "normal"
+   },
+   "pre": 0.0,
+   "hold": 0.8,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Don't cut corners."
+   },
+   "sub": {
+    "main": "Don't cut corners.",
+    "pron": "돈 컷 코너스"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.3,
+   "say": {
+    "who": "cat",
+    "lang": "en",
+    "text": "Don't cut corners."
+   },
+   "sub": {
+    "main": "Don't cut corners.",
+    "pron": "돈 컷 코너스",
+    "mean": "대충 하지 마"
+   }
+  },
+  {
+   "scene": "final",
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy"
+   },
+   "pre": 0.1,
+   "hold": 0.4,
+   "say": {
+    "who": "penguin",
+    "lang": "en",
+    "text": "You're right. Let's do it properly."
+   },
+   "sub": {
+    "main": "You're right. Let's do it properly.",
+    "pron": "유어 라잇. 렛츠 두 잇 프라펄리",
+    "mean": "맞아, 제대로 하자"
+   }
+  },
+  {
+   "scene": "final",
+   "owl": true,
+   "mood": {
+    "cat": "happy",
+    "penguin": "happy",
+    "owl": "happy"
+   },
+   "pre": 0.3,
+   "hold": 0.9,
+   "say": {
+    "who": "narrator",
+    "lang": "ko",
+    "text": "따라 했다면 댓글에 완료!"
+   },
+   "sub": {
+    "main": "따라 했다면\n댓글에 ‘완료’!"
+   }
+  }
+ ],
+ "quiz": {
+  "title": "Q. “cut corners” 무슨 뜻?",
+  "a": {
+   "text": "대충 하지 마",
+   "pron": "절차를 건너뛰지 마"
+  },
+  "b": {
+   "text": "모서리를 자르지 마",
+   "pron": "(직역) 모퉁이를 잘라"
+  }
+ },
+ "answerCard": {
+  "text": "Don't cut corners.",
+  "pron": "돈 컷 코너스"
+ }
+}
